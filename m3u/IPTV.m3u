@@ -380,11 +380,11 @@ http://148.135.93.213:81/live.php?id=CHC动作电影
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/CHC家庭影院.png" group-title="电影",CHC家庭影院
 http://148.135.93.213:81/live.php?id=CHC家庭影院
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/CCTV6.png" group-title="电影",CCTV6
-https://127.0.0.1:8080/1905/cctv6.m3u8?t=1798055446&key=7f82178908343dc62e184634b823d7c5
+https://127.0.0.1:8080/1905/cctv6.m3u8?t=1798070551&key=0fdd8b5ec43505bcc693ca86ec538533
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/1905国内电影.png" group-title="电影",1905国内电影
-https://127.0.0.1:8080/1905/1905a.m3u8?t=1798055446&key=1c18e9608731bf6274f5507ee949f293
+https://127.0.0.1:8080/1905/1905a.m3u8?t=1798070551&key=9d1a78c8b5f2f8d86f26179ab59c4521
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/1905国外电影.png" group-title="电影",1905国外电影
-https://127.0.0.1:8080/1905/1905b.m3u8?t=1798055446&key=fcd7f7d8825e5094397613380b18f667
+https://127.0.0.1:8080/1905/1905b.m3u8?t=1798070551&key=0793023987114eec042920c4cdfafdd0
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/黑莓电影.png" group-title="电影",黑莓电影
 http://[2409:8087:1a0b:df::4014]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225743/index.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/超级电影.png" group-title="电影",超级电影
@@ -4174,13 +4174,13 @@ https://live.metshop.top/yy/1354932407
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/航拍中国第1季.png" group-title="YY轮播",航拍中国第1季
 https://live.metshop.top/yy/1354936136
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/bks1004.png" group-title="afreecatv",bks1004
-https://127.0.0.1:8080/afreecatv/bks1004.m3u8?t=1798055446&key=d58aa41b5e71eb2320d65e85725df4b8
+https://127.0.0.1:8080/afreecatv/bks1004.m3u8?t=1798070551&key=16070232ea3280d947575fbf1ac13eb6
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/sol3712.png" group-title="afreecatv",sol3712
-https://127.0.0.1:8080/afreecatv/sol3712.m3u8?t=1798055446&key=d13c3b59d5f1b32a0ddfbd92a067dcfe
+https://127.0.0.1:8080/afreecatv/sol3712.m3u8?t=1798070551&key=79af8a6222b0f065c20309f7158cff09
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/dlsgk1763.png" group-title="afreecatv",dlsgk1763
-https://127.0.0.1:8080/afreecatv/dlsgk1763.m3u8?t=1798055446&key=36234ddcbedf565ad916b477a920858f
+https://127.0.0.1:8080/afreecatv/dlsgk1763.m3u8?t=1798070551&key=ca03c83da3cb93f0050dd5c654cb6674
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/hl6260.png" group-title="afreecatv",hl6260
-https://127.0.0.1:8080/afreecatv/hl6260.m3u8?t=1798055446&key=c5123f98a75085194213f99cc2d164a1
+https://127.0.0.1:8080/afreecatv/hl6260.m3u8?t=1798070551&key=54466459bbacd443fdc28efe4741a4eb
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/凤凰中文.png" group-title="香港",凤凰中文
 http://116.162.6.192/1.v.smtcdns.net/qctv.fengshows.cn/live/0701pcc72.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/凤凰资讯.png" group-title="香港",凤凰资讯
@@ -4432,537 +4432,537 @@ https://gat.zhoujie218.top/litv/litv-longturn22
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/寰宇財經台.png" group-title="灣灣专线",寰宇財經台
 https://gat.zhoujie218.top/litv/litv-longturn23
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/RTHK32.png" group-title="Smartv",RTHK32
-https://127.0.0.1:8080/smartv/rhk32_twn.m3u8?t=1798055446&key=c3081da8bccf71f806c8a2fbf0911464
+https://127.0.0.1:8080/smartv/rhk32_twn.m3u8?t=1798070551&key=f19bbaef6be01f34b2cb0e58fa6b7d67
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/RTHK31.png" group-title="Smartv",RTHK31
-https://127.0.0.1:8080/smartv/rhk31_twn.m3u8?t=1798055446&key=17eb0558dc46055bc68ea97a75a626f7
+https://127.0.0.1:8080/smartv/rhk31_twn.m3u8?t=1798070551&key=38ccd1695352ad899cc1dacd7c7f54d5
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/凤凰卫视.png" group-title="Smartv",凤凰卫视
-https://127.0.0.1:8080/smartv/phoenixtv_hd.m3u8?t=1798055446&key=3c5234a01c0a802585be4077bb71fb73
+https://127.0.0.1:8080/smartv/phoenixtv_hd.m3u8?t=1798070551&key=67b3131779761390d64e0b428bd1f51c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/无线财经资讯.png" group-title="Smartv",无线财经资讯
-https://127.0.0.1:8080/smartv/tvbcaijing_twn.m3u8?t=1798055446&key=9a8b80e6f9e0cebfa98d5674a14e40ac
+https://127.0.0.1:8080/smartv/tvbcaijing_twn.m3u8?t=1798070551&key=2e8722d04ca73af554c5650af72697ba
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/VIUTV1.png" group-title="Smartv",VIUTV1
-https://127.0.0.1:8080/smartv/viu1_twn.m3u8?t=1798055446&key=6d3fd52ba0e485acde0d0fb830de34be
+https://127.0.0.1:8080/smartv/viu1_twn.m3u8?t=1798070551&key=b9532e28fcb4b741c37b1152a21b33ed
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/无线新闻.png" group-title="Smartv",无线新闻
-https://127.0.0.1:8080/smartv/inews_twn.m3u8?t=1798055446&key=81b5f3a14cfcc4a75acf1152c942a141
+https://127.0.0.1:8080/smartv/inews_twn.m3u8?t=1798070551&key=efffd93ba22d5b61dbea5b66bae8c150
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/龙华戏剧.png" group-title="Smartv",龙华戏剧
-https://127.0.0.1:8080/smartv/lunghuaxiju_twn.m3u8?t=1798055446&key=f7876bbd7769c20a598d835eaa56bb51
+https://127.0.0.1:8080/smartv/lunghuaxiju_twn.m3u8?t=1798070551&key=6fe75f2073961be41b123c0fc9bbe8bb
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/龙华偶像.png" group-title="Smartv",龙华偶像
-https://127.0.0.1:8080/smartv/lunghuaidol_twn.m3u8?t=1798055446&key=db497eaa816b34490dec21789f9fc8ee
+https://127.0.0.1:8080/smartv/lunghuaidol_twn.m3u8?t=1798070551&key=06f2970cf826e4b314dcb6bdfa60a12f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/龙华卡通.png" group-title="Smartv",龙华卡通
-https://127.0.0.1:8080/smartv/jingtiancartoon_twn.m3u8?t=1798055446&key=626c6a01c3e4f93b4ba90a82ea5ccd50
+https://127.0.0.1:8080/smartv/jingtiancartoon_twn.m3u8?t=1798070551&key=44e0cb5cb7feb98a1d3ad692c820a66f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/非凡新闻.png" group-title="Smartv",非凡新闻
-https://127.0.0.1:8080/smartv/feifannews_twn.m3u8?t=1798055446&key=188b863145c1c8febe8903af9b302e6d
+https://127.0.0.1:8080/smartv/feifannews_twn.m3u8?t=1798070551&key=340316db485d9d73bf79ce8a31402a0c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/美亚电影.png" group-title="Smartv",美亚电影
-https://127.0.0.1:8080/smartv/meiyamovie_twn.m3u8?t=1798055446&key=d847a78ef1069d5e6327a6a00d782b6e
+https://127.0.0.1:8080/smartv/meiyamovie_twn.m3u8?t=1798070551&key=e4c6661c9b3a0a9128f81036956be08e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Arirang.png" group-title="Smartv",Arirang
-https://127.0.0.1:8080/smartv/arirang_twn.m3u8?t=1798055446&key=420f68abffdb883e81db447eac27045f
+https://127.0.0.1:8080/smartv/arirang_twn.m3u8?t=1798070551&key=04846d51d61bc7cdb524510ee97f801d
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/好莱坞电影.png" group-title="Smartv",好莱坞电影
-https://127.0.0.1:8080/smartv/hollywoodmovies_twn.m3u8?t=1798055446&key=f0e236e2407080ff9c552acee1506672
+https://127.0.0.1:8080/smartv/hollywoodmovies_twn.m3u8?t=1798070551&key=cdc3b3f8574d1df2de0b486bb45ecd27
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/爱尔达体育2.png" group-title="Smartv",爱尔达体育2
-https://127.0.0.1:8080/smartv/eltasport2_twn.m3u8?t=1798055446&key=2dbc45f1a63c63cd6f03e1455a4ff74f
+https://127.0.0.1:8080/smartv/eltasport2_twn.m3u8?t=1798070551&key=528287e57616cdd84b21cb0b3bbcf7e1
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/爱尔达体育1.png" group-title="Smartv",爱尔达体育1
-https://127.0.0.1:8080/smartv/eltasport_twn.m3u8?t=1798055446&key=95af3aaf7f0ffb57044aa09c76d1c26e
+https://127.0.0.1:8080/smartv/eltasport_twn.m3u8?t=1798070551&key=3f8f376410c532e4c4fd0be04ebc770e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/民视新闻.png" group-title="Smartv",民视新闻
-https://127.0.0.1:8080/smartv/ftvnew_taiwan.m3u8?t=1798055446&key=46fbc27a5ef003d291d0d0c50582247c
+https://127.0.0.1:8080/smartv/ftvnew_taiwan.m3u8?t=1798070551&key=e48e39db19e38280b94278f5389158c6
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/民视台湾.png" group-title="Smartv",民视台湾
-https://127.0.0.1:8080/smartv/ftvtaiwan_twn.m3u8?t=1798055446&key=41b297f7ec8f31c3f1210c88b18a6c46
+https://127.0.0.1:8080/smartv/ftvtaiwan_twn.m3u8?t=1798070551&key=a9fd65e884b2a0a9678be2a4c97c08ec
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/民视.png" group-title="Smartv",民视
-https://127.0.0.1:8080/smartv/ftvhd_taiwan.m3u8?t=1798055446&key=bd8f4d0a7a6223a679a42406c6470951
+https://127.0.0.1:8080/smartv/ftvhd_taiwan.m3u8?t=1798070551&key=0d649dca3cf549770cd26ec05f8ef749
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/年代新闻.png" group-title="Smartv",年代新闻
-https://127.0.0.1:8080/smartv/niandainews_twn.m3u8?t=1798055446&key=1f3918cbfaf89c1ce1a545f19d1716b6
+https://127.0.0.1:8080/smartv/niandainews_twn.m3u8?t=1798070551&key=c408b811a59c3c01511e0878f41d7e06
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/大爱1.png" group-title="Smartv",大爱1
-https://127.0.0.1:8080/smartv/daai_twn.m3u8?t=1798055446&key=88a5cd354655f4796c74a22faa016b19
+https://127.0.0.1:8080/smartv/daai_twn.m3u8?t=1798070551&key=ee2cffa7fed7db1049a7cc221bfc1040
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/博斯高球2.png" group-title="Smartv",博斯高球2
-https://127.0.0.1:8080/smartv/bosigolf2_twn.m3u8?t=1798055446&key=607558318fdb6bf3abbfb40c6d5218ea
+https://127.0.0.1:8080/smartv/bosigolf2_twn.m3u8?t=1798070551&key=be96e5e29f8f33ff2ae79f52531036aa
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/博斯运动2.png" group-title="Smartv",博斯运动2
-https://127.0.0.1:8080/smartv/bosisport2_twn.m3u8?t=1798055446&key=ae46d0fead0d43d27a3dd21be091d916
+https://127.0.0.1:8080/smartv/bosisport2_twn.m3u8?t=1798070551&key=d030e8544e1bf01ea790c7334f944434
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/博斯运动1.png" group-title="Smartv",博斯运动1
-https://127.0.0.1:8080/smartv/bosisport1_twn.m3u8?t=1798055446&key=017e8829593674244138a7849cd16f8c
+https://127.0.0.1:8080/smartv/bosisport1_twn.m3u8?t=1798070551&key=007169c945ca5bcc77b147c3d00b2e19
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/博斯网球.png" group-title="Smartv",博斯网球
-https://127.0.0.1:8080/smartv/bositennis_twn.m3u8?t=1798055446&key=bf250e931224d87dfbe7a41bbc76de20
+https://127.0.0.1:8080/smartv/bositennis_twn.m3u8?t=1798070551&key=406ca1fdff1a17641ac8e419d0f92d0b
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/华视.png" group-title="Smartv",华视
-https://127.0.0.1:8080/smartv/ctshd_twn.m3u8?t=1798055446&key=35edfa36492d68435b3b68a233a7e288
+https://127.0.0.1:8080/smartv/ctshd_twn.m3u8?t=1798070551&key=d4a7ee4ff1278b36cb4a55fa55072e2a
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/公视.png" group-title="Smartv",公视
-https://127.0.0.1:8080/smartv/ctv_taiwan.m3u8?t=1798055446&key=4f3b6c41000bd0cf637616e55305687d
+https://127.0.0.1:8080/smartv/ctv_taiwan.m3u8?t=1798070551&key=5e8d1b0d280fe3299a8609492312c3a1
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/八大综合.png" group-title="Smartv",八大综合
-https://127.0.0.1:8080/smartv/badazhonghe.m3u8?t=1798055446&key=ca734c308bacd6474cb69dc920acbfd1
+https://127.0.0.1:8080/smartv/badazhonghe.m3u8?t=1798070551&key=40ccc806e3c0fbbdd76030564bcc80e2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中视新闻.png" group-title="Smartv",中视新闻
-https://127.0.0.1:8080/smartv/zhongshinews_twn.m3u8?t=1798055446&key=0d76ed962c893cc4cd8d886645840236
+https://127.0.0.1:8080/smartv/zhongshinews_twn.m3u8?t=1798070551&key=47d8f2f2d9b9e9126751b9b0328b0aa3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中视.png" group-title="Smartv",中视
-https://127.0.0.1:8080/smartv/zhongshihd_twn.m3u8?t=1798055446&key=fca4594e7022ac73865a8cc4627f9c17
+https://127.0.0.1:8080/smartv/zhongshihd_twn.m3u8?t=1798070551&key=0d724dc023583fe8fa2376e406edf7b4
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中天娱乐.png" group-title="Smartv",中天娱乐
-https://127.0.0.1:8080/smartv/ctient.m3u8?t=1798055446&key=613feac61c886ef57fa09cc144d6c61f
+https://127.0.0.1:8080/smartv/ctient.m3u8?t=1798070551&key=0c7d46c9baeda455974f820bbc34d642
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中天亚洲.png" group-title="Smartv",中天亚洲
-https://127.0.0.1:8080/smartv/ctiasia_twn.m3u8?t=1798055446&key=b6101137d7b7e6f5283bb90097a386a5
+https://127.0.0.1:8080/smartv/ctiasia_twn.m3u8?t=1798070551&key=ef7c3c720c39cb97d16afd6690f0b9a3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/东森超视.png" group-title="Smartv",东森超视
-https://127.0.0.1:8080/smartv/ettvsuper.m3u8?t=1798055446&key=2436f016068d6b133fb235c5bbf82914
+https://127.0.0.1:8080/smartv/ettvsuper.m3u8?t=1798070551&key=6953c3dc4ca71491522e2c9e0e1def33
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/东森戏剧.png" group-title="Smartv",东森戏剧
-https://127.0.0.1:8080/smartv/ettvdrama.m3u8?t=1798055446&key=a35cec1094cb972ad2257c9a05fe8b0e
+https://127.0.0.1:8080/smartv/ettvdrama.m3u8?t=1798070551&key=88b1d56e6de5a0dff9b2d13d53dce9b1
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/三立综合.png" group-title="Smartv",三立综合
-https://127.0.0.1:8080/smartv/sanlizhonghe.m3u8?t=1798055446&key=1fe1902bc1bda5384738c4031cc30cd4
+https://127.0.0.1:8080/smartv/sanlizhonghe.m3u8?t=1798070551&key=5c0ac7d0ebe6f6f05d0783d979a62277
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/三立戏剧.png" group-title="Smartv",三立戏剧
-https://127.0.0.1:8080/smartv/sanlixiju_twn.m3u8?t=1798055446&key=a7cb8ce286b4531b2b4ddf4ecf27d3a8
+https://127.0.0.1:8080/smartv/sanlixiju_twn.m3u8?t=1798070551&key=d33b0c447d93c84da30ee1cd602f127c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/东森电影.png" group-title="Smartv",东森电影
-https://127.0.0.1:8080/smartv/ettvmovie.m3u8?t=1798055446&key=b290fac145cce0ac0b349914fa79c0fc
+https://127.0.0.1:8080/smartv/ettvmovie.m3u8?t=1798070551&key=0a20e0ac8d3b75b35bcf17d889eb5cd5
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/东森综合.png" group-title="Smartv",东森综合
-https://127.0.0.1:8080/smartv/ettvzhonghe.m3u8?t=1798055446&key=e6d5250429f570cd23ba31e953c11b8a
+https://127.0.0.1:8080/smartv/ettvzhonghe.m3u8?t=1798070551&key=b7dff31ade1d044d1fe7c020b18384d4
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中天综合.png" group-title="Smartv",中天综合
-https://127.0.0.1:8080/smartv/ctizhonghe.m3u8?t=1798055446&key=d052125dca3195308554dfc07f94d81d
+https://127.0.0.1:8080/smartv/ctizhonghe.m3u8?t=1798070551&key=35670593be5669701799b8ab7b8ada04
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/八大综合.png" group-title="Smartv",八大综合
-https://127.0.0.1:8080/smartv/badazhonghe.m3u8?t=1798055446&key=ca734c308bacd6474cb69dc920acbfd1
+https://127.0.0.1:8080/smartv/badazhonghe.m3u8?t=1798070551&key=40ccc806e3c0fbbdd76030564bcc80e2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/八大戏剧.png" group-title="Smartv",八大戏剧
-https://127.0.0.1:8080/smartv/badadrama.m3u8?t=1798055446&key=3b9335fdcd3487187cb47af0309cfbc9
+https://127.0.0.1:8080/smartv/badadrama.m3u8?t=1798070551&key=1360f52a54e91d87e019831f6af882cd
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/八大第一.png" group-title="Smartv",八大第一
-https://127.0.0.1:8080/smartv/badafirst.m3u8?t=1798055446&key=56ce8f45106eeb8d337970c7eb759f9d
+https://127.0.0.1:8080/smartv/badafirst.m3u8?t=1798070551&key=c45796a42dc6f202584ddf1e5b8fc01a
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/小太阳.png" group-title="Smartv",小太阳
-https://127.0.0.1:8080/smartv/Xiaotaiyang.m3u8?t=1798055446&key=d3f6c8b460ea3e72c087473a9361ca43
+https://127.0.0.1:8080/smartv/Xiaotaiyang.m3u8?t=1798070551&key=eb7f2b7c884330910851f4748b713b07
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/靖天卡通.png" group-title="Smartv",靖天卡通
-https://127.0.0.1:8080/smartv/jingtiancartoon_twn.m3u8?t=1798055446&key=626c6a01c3e4f93b4ba90a82ea5ccd50
+https://127.0.0.1:8080/smartv/jingtiancartoon_twn.m3u8?t=1798070551&key=44e0cb5cb7feb98a1d3ad692c820a66f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/靖天国际.png" group-title="Smartv",靖天国际
-https://127.0.0.1:8080/smartv/jingtianintl_twn.m3u8?t=1798055446&key=e640b88d2ee78f3043e2f0c1d16a2cec
+https://127.0.0.1:8080/smartv/jingtianintl_twn.m3u8?t=1798070551&key=15bc7cd9748116dfbf8a20eae712ab04
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TVBS News.png" group-title="Smartv",TVBS News
-https://127.0.0.1:8080/smartv/tvbs_n.m3u8?t=1798055446&key=19be316dc55379cd409559601a613965
+https://127.0.0.1:8080/smartv/tvbs_n.m3u8?t=1798070551&key=37c0214eab7c7ecee92e6a2989db42d2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TVBS.png" group-title="Smartv",TVBS
-https://127.0.0.1:8080/smartv/tvbs.m3u8?t=1798055446&key=59c374edc59c6d38e83e1e860d6d1114
+https://127.0.0.1:8080/smartv/tvbs.m3u8?t=1798070551&key=bd53b400bae253234f7650be9634d45e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/EYETV戏剧.png" group-title="Smartv",EYETV戏剧
-https://127.0.0.1:8080/smartv/eyetvxiju_twn.m3u8?t=1798055446&key=23d98c8b30b860e42f5b44e0c80082d5
+https://127.0.0.1:8080/smartv/eyetvxiju_twn.m3u8?t=1798070551&key=06383555d777eef43c71adaf09a433db
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/EYETV旅游.png" group-title="Smartv",EYETV旅游
-https://127.0.0.1:8080/smartv/eyetvtravel_twn.m3u8?t=1798055446&key=93fb746edd6578ef9ec919fb02827c4b
+https://127.0.0.1:8080/smartv/eyetvtravel_twn.m3u8?t=1798070551&key=5943739bc2d82ef6ec759f0771e61afd
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TVBS欢乐.png" group-title="Smartv",TVBS欢乐
-https://127.0.0.1:8080/smartv/tvbshuanle_twn.m3u8?t=1798055446&key=43ff2118336caa357af8a8c1cc141e35
+https://127.0.0.1:8080/smartv/tvbshuanle_twn.m3u8?t=1798070551&key=f572e7e6f7a06a470e2c5ebc49a12b46
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Zee TV HD.png" group-title="Smartv",Zee TV HD
-https://127.0.0.1:8080/smartv/Zeetvhd.m3u8?t=1798055446&key=610bd07f9a9162b666c7f6096ce9453d
+https://127.0.0.1:8080/smartv/Zeetvhd.m3u8?t=1798070551&key=f7124c92852cd68829a3527c651c53e8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Warner TV.png" group-title="Smartv",Warner TV
-https://127.0.0.1:8080/smartv/WarnerTV.m3u8?t=1798055446&key=178c2d74d7c540fe8cf53e169370622e
+https://127.0.0.1:8080/smartv/WarnerTV.m3u8?t=1798070551&key=3cb6c6c168792d98c9834d8fa3ccef18
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Viu6.png" group-title="Smartv",Viu6
-https://127.0.0.1:8080/smartv/viusix_twn.m3u8?t=1798055446&key=ebcc9ae5b636f43fae2900c99722ef58
+https://127.0.0.1:8080/smartv/viusix_twn.m3u8?t=1798070551&key=3719aac50bf66060747b07dcb39095c3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Vasantham.png" group-title="Smartv",Vasantham
-https://127.0.0.1:8080/smartv/Vasantham.m3u8?t=1798055446&key=559911be05ccbeb95058610aa205436b
+https://127.0.0.1:8080/smartv/Vasantham.m3u8?t=1798070551&key=f7e6ea232c92f0053844c245706b4bf2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TvN.png" group-title="Smartv",TvN
-https://127.0.0.1:8080/smartv/TVN.m3u8?t=1798055446&key=3e8442ef8e8146669f1b40f97d4fe556
+https://127.0.0.1:8080/smartv/TVN.m3u8?t=1798070551&key=111c8107eba15984d10e0175de7bee1a
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/True Premium 2 HD.png" group-title="Smartv",True Premium 2 HD
-https://127.0.0.1:8080/smartv/truepre2_pat.m3u8?t=1798055446&key=c0c274c6d88d091f59cd99ef1fb77c59
+https://127.0.0.1:8080/smartv/truepre2_pat.m3u8?t=1798070551&key=35b95368e2efaeb83a0de7cfec69d948
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/True Premium 1 HD.png" group-title="Smartv",True Premium 1 HD
-https://127.0.0.1:8080/smartv/truepre1_pat.m3u8?t=1798055446&key=55d03585eb9e81559dffed06af4a880e
+https://127.0.0.1:8080/smartv/truepre1_pat.m3u8?t=1798070551&key=1e75c9f5dd9212067f1cf0b0e8a82460
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Transtv.png" group-title="Smartv",Transtv
-https://127.0.0.1:8080/smartv/Transtv.m3u8?t=1798055446&key=51f8fb535f6e4712d03e0058086c8a3c
+https://127.0.0.1:8080/smartv/Transtv.m3u8?t=1798070551&key=0c8927f0d68114e78faaaf01c6859013
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Trans 7.png" group-title="Smartv",Trans 7
-https://127.0.0.1:8080/smartv/Trans7_eko.m3u8?t=1798055446&key=0dd491893d521b9e87293260f0a41a0e
+https://127.0.0.1:8080/smartv/Trans7_eko.m3u8?t=1798070551&key=d0fa8133d2fd4a9ae9acadb7e675037f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Tnn24.png" group-title="Smartv",Tnn24
-https://127.0.0.1:8080/smartv/tnn24_pat.m3u8?t=1798055446&key=5ee048ac0c07b339e9903047412e7c07
+https://127.0.0.1:8080/smartv/tnn24_pat.m3u8?t=1798070551&key=8a3e033328afd4fdcc78d245fe903428
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Thrill.png" group-title="Smartv",Thrill
-https://127.0.0.1:8080/smartv/Thrill.m3u8?t=1798055446&key=2433de4676879d7a0c7d5aa312b7c244
+https://127.0.0.1:8080/smartv/Thrill.m3u8?t=1798070551&key=9b06181a76584d6c2c9c56a848f51008
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Tawaf TV.png" group-title="Smartv",Tawaf TV
-https://127.0.0.1:8080/smartv/TawafTV.m3u8?t=1798055446&key=1fa7b49e5f42ff6239693dbfdc5f8700
+https://127.0.0.1:8080/smartv/TawafTV.m3u8?t=1798070551&key=d3a21fdcc6dc55577c77411a8a3acc29
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TVRI National.png" group-title="Smartv",TVRI National
-https://127.0.0.1:8080/smartv/TVRI.m3u8?t=1798055446&key=5cbfacf80df761a351e5182cd8c05f0f
+https://127.0.0.1:8080/smartv/TVRI.m3u8?t=1798070551&key=327d7032512b5d4261913803b6e57806
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TVMU.png" group-title="Smartv",TVMU
-https://127.0.0.1:8080/smartv/TVMU_eko.m3u8?t=1798055446&key=f5dd5912ee0ba0f40610b6b8acebe656
+https://127.0.0.1:8080/smartv/TVMU_eko.m3u8?t=1798070551&key=689fd931d3d9f5ab8408625064cc85b5
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TV9.png" group-title="Smartv",TV9
-https://127.0.0.1:8080/smartv/TV9.m3u8?t=1798055446&key=6ba42ccda8b6eddf07bd22d5cb310843
+https://127.0.0.1:8080/smartv/TV9.m3u8?t=1798070551&key=5c2857e149a30e49b136434df5b385b7
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TV9 Indonesia.png" group-title="Smartv",TV9 Indonesia
-https://127.0.0.1:8080/smartv/TV9_eko.m3u8?t=1798055446&key=a64c1a5000dfe35d750ecd09c99abaa7
+https://127.0.0.1:8080/smartv/TV9_eko.m3u8?t=1798070551&key=854550eeec89f90a6b1a0e503984b29f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TV8.png" group-title="Smartv",TV8
-https://127.0.0.1:8080/smartv/TV8.m3u8?t=1798055446&key=c725f6329597f76c9551f839f6d6c811
+https://127.0.0.1:8080/smartv/TV8.m3u8?t=1798070551&key=b2444d0521d095dcecfc6780d730b418
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TV3.png" group-title="Smartv",TV3
-https://127.0.0.1:8080/smartv/TV3.m3u8?t=1798055446&key=17a24e643d284a538e9d3bfd09a729e3
+https://127.0.0.1:8080/smartv/TV3.m3u8?t=1798070551&key=5141d664f6450c78ae840efeda963e8f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TV3 backup.png" group-title="Smartv",TV3 backup
-https://127.0.0.1:8080/smartv/TV3_backup.m3u8?t=1798055446&key=a2db43dc2b20c1831e15b8aceb1d1916
+https://127.0.0.1:8080/smartv/TV3_backup.m3u8?t=1798070551&key=0881b93f72262b930f424bf515e102fc
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TV2.png" group-title="Smartv",TV2
-https://127.0.0.1:8080/smartv/TV2.m3u8?t=1798055446&key=8978ba46ffa867a72fa94d0cbb86f28b
+https://127.0.0.1:8080/smartv/TV2.m3u8?t=1798070551&key=1d8833caa2aaf603b18c3ac48a53389e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TV1.png" group-title="Smartv",TV1
-https://127.0.0.1:8080/smartv/TV1.m3u8?t=1798055446&key=1bd8f2e3aa7f1c3cea2c73e59bb22c95
+https://127.0.0.1:8080/smartv/TV1.m3u8?t=1798070551&key=4864903901f6ab96ee6215749c214bc8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TPTV.png" group-title="Smartv",TPTV
-https://127.0.0.1:8080/smartv/tptv_pat.m3u8?t=1798055446&key=e35bab455c8998511142ab946e652e3b
+https://127.0.0.1:8080/smartv/tptv_pat.m3u8?t=1798070551&key=e6e8ac62f05117da5a036305c9250621
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TLC.png" group-title="Smartv",TLC
-https://127.0.0.1:8080/smartv/Tlc.m3u8?t=1798055446&key=a1a4b7e5e05e2c63c2d2847e3105022a
+https://127.0.0.1:8080/smartv/Tlc.m3u8?t=1798070551&key=c2c09f6e6e11444ee5748ce6204c0d5e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Suria.png" group-title="Smartv",Suria
-https://127.0.0.1:8080/smartv/Suria.m3u8?t=1798055446&key=95072d122e9bb0bcb11fa1793b614f8b
+https://127.0.0.1:8080/smartv/Suria.m3u8?t=1798070551&key=3aa8f5c9d7f1bbef261eded5a4dd88f2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/体育3.png" group-title="Smartv",体育3
-https://127.0.0.1:8080/smartv/Assp3.m3u8?t=1798055446&key=20a882c5b2b3cb676aed5745daea248b
+https://127.0.0.1:8080/smartv/Assp3.m3u8?t=1798070551&key=702a9fd9e5d2890bbc9248db3f59afd3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/体育2.png" group-title="Smartv",体育2
-https://127.0.0.1:8080/smartv/Assp2.m3u8?t=1798055446&key=85e8f341d6b94f7ef267654cdfd42071
+https://127.0.0.1:8080/smartv/Assp2.m3u8?t=1798070551&key=715a50d93d576a043cf88b8415b65e33
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Sunnah HD.png" group-title="Smartv",Sunnah HD
-https://127.0.0.1:8080/smartv/sunnah_mido.m3u8?t=1798055446&key=bbebf93ca0736836b6d5096d805c748b
+https://127.0.0.1:8080/smartv/sunnah_mido.m3u8?t=1798070551&key=b8a3a95059bfd649a76e337f37021594
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Sun Music.png" group-title="Smartv",Sun Music
-https://127.0.0.1:8080/smartv/sunmusic_raj.m3u8?t=1798055446&key=ef1b9d7f3d13d1a54750607d6ffbf41d
+https://127.0.0.1:8080/smartv/sunmusic_raj.m3u8?t=1798070551&key=947c49fe188691bfda2e8871acbc9746
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Star Vijay.png" group-title="Smartv",Star Vijay
-https://127.0.0.1:8080/smartv/Starvijay.m3u8?t=1798055446&key=266cf23d79328028f46a5a59be27e1f1
+https://127.0.0.1:8080/smartv/Starvijay.m3u8?t=1798070551&key=c4d19dc67226e6f5f9eda88d0dfc1df7
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Star Vijay India.png" group-title="Smartv",Star Vijay India
-https://127.0.0.1:8080/smartv/starvijay_raj.m3u8?t=1798055446&key=16c40489069b2546f9b6afa2a64ccfe2
+https://127.0.0.1:8080/smartv/starvijay_raj.m3u8?t=1798070551&key=0b374deeb5d66d08bc8bb4d753a222ed
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Sony Six HD.png" group-title="Smartv",Sony Six HD
-https://127.0.0.1:8080/smartv/sonysix_raj.m3u8?t=1798055446&key=3331f9b513860ce0dbc02ec54b97ee6b
+https://127.0.0.1:8080/smartv/sonysix_raj.m3u8?t=1798070551&key=b6953bf5350478c753c180f59316c75a
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Sony HD.png" group-title="Smartv",Sony HD
-https://127.0.0.1:8080/smartv/SetOne.m3u8?t=1798055446&key=19f53d97a00c7a18c2883f4121067f27
+https://127.0.0.1:8080/smartv/SetOne.m3u8?t=1798070551&key=385086ca83e297d587dc6dfd30e1d488
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Skynews.png" group-title="Smartv",Skynews
-https://127.0.0.1:8080/smartv/skynews_antik.m3u8?t=1798055446&key=4e086e1e7b917e2c5020db2478c700a6
+https://127.0.0.1:8080/smartv/skynews_antik.m3u8?t=1798070551&key=7a2aaffb6dc50723d8c808e7e7bbe8c9
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/SCTV.png" group-title="Smartv",SCTV
-https://127.0.0.1:8080/smartv/Sctv.m3u8?t=1798055446&key=f2db3569ab721c12c5c2fe6d85cae44d
+https://127.0.0.1:8080/smartv/Sctv.m3u8?t=1798070551&key=34273608e9dea7271c278b42ff8bc451
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/SCM.png" group-title="Smartv",SCM
-https://127.0.0.1:8080/smartv/Weishimovie.m3u8?t=1798055446&key=6948f6b12d907c9e4bd365374f3888f0
+https://127.0.0.1:8080/smartv/Weishimovie.m3u8?t=1798070551&key=a1bb621e571bb63010ea036f487b2a64
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/RTM Sports HD.png" group-title="Smartv",RTM Sports HD
-https://127.0.0.1:8080/smartv/Rtmsport.m3u8?t=1798055446&key=14defbe65014a3c73ac37de92638c6fc
+https://127.0.0.1:8080/smartv/Rtmsport.m3u8?t=1798070551&key=fa91d153461682098fcafc9be28ceb0b
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/RCTI.png" group-title="Smartv",RCTI
-https://127.0.0.1:8080/smartv/Rcti.m3u8?t=1798055446&key=f2c6e8a9b6b9f8d57238272a6c649502
+https://127.0.0.1:8080/smartv/Rcti.m3u8?t=1798070551&key=c1c4dd067c17f37888abc91e60b11b44
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Quran HD.png" group-title="Smartv",Quran HD
-https://127.0.0.1:8080/smartv/quran_mido.m3u8?t=1798055446&key=1ec5b380263f2562fdf3f9e535322036
+https://127.0.0.1:8080/smartv/quran_mido.m3u8?t=1798070551&key=8cf7a1cbef704d4959ff78f435745371
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Prima.png" group-title="Smartv",Prima
-https://127.0.0.1:8080/smartv/Prima.m3u8?t=1798055446&key=0528665d52eb91f5c28978d8ed806190
+https://127.0.0.1:8080/smartv/Prima.m3u8?t=1798070551&key=c89a9390866479b1ccd49b2dd3810674
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Pick TV.png" group-title="Smartv",Pick TV
-https://127.0.0.1:8080/smartv/picktv_antik.m3u8?t=1798055446&key=3ba99a5f2fbad8ed04024622d97d659b
+https://127.0.0.1:8080/smartv/picktv_antik.m3u8?t=1798070551&key=0fd3740ae2db5ad4553cca5238919efc
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/PPTV Thailand1.png" group-title="Smartv",PPTV Thailand1
-https://127.0.0.1:8080/smartv/pptv_pat.m3u8?t=1798055446&key=94475ea2f5f0b08ee02ae30fb0a4e418
+https://127.0.0.1:8080/smartv/pptv_pat.m3u8?t=1798070551&key=a67eee7dfc9a231da8ede6598e89a154
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/One.png" group-title="Smartv",One
-https://127.0.0.1:8080/smartv/One.m3u8?t=1798055446&key=db80d03076ebd35ddc367d69cf4b4dbf
+https://127.0.0.1:8080/smartv/One.m3u8?t=1798070551&key=25a80248c556667d126caf865f5ebc1e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Oasis.png" group-title="Smartv",Oasis
-https://127.0.0.1:8080/smartv/Oasis.m3u8?t=1798055446&key=56d40578eb7ea5b9fcb3f7d7f6b8c6bb
+https://127.0.0.1:8080/smartv/Oasis.m3u8?t=1798070551&key=d7dfdfc45cda75f80de132148c962fa2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Nickelodeon.png" group-title="Smartv",Nickelodeon
-https://127.0.0.1:8080/smartv/Nickelodeon.m3u8?t=1798055446&key=e103a73118bc7e02961b201e39d0f792
+https://127.0.0.1:8080/smartv/Nickelodeon.m3u8?t=1798070551&key=79624f273c64d88dcb242091a3a27e93
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Nick Jr.png" group-title="Smartv",Nick Jr
-https://127.0.0.1:8080/smartv/Nickjr.m3u8?t=1798055446&key=292ff668ec4f6a4c959677230db49acb
+https://127.0.0.1:8080/smartv/Nickjr.m3u8?t=1798070551&key=254f91a2f2c7b9eca0f12ec48fb678a2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/News 18 Tamil.png" group-title="Smartv",News 18 Tamil
-https://127.0.0.1:8080/smartv/news18tamil_raj.m3u8?t=1798055446&key=b9797dfc23fe5f14a501d453f7ee79da
+https://127.0.0.1:8080/smartv/news18tamil_raj.m3u8?t=1798070551&key=d00e956fb93af5696a5557d601e2ef52
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/New.png" group-title="Smartv",New
-https://127.0.0.1:8080/smartv/new_pat.m3u8?t=1798055446&key=dd8f5f2f3c0bdbd4152cd3cf9fd472b2
+https://127.0.0.1:8080/smartv/new_pat.m3u8?t=1798070551&key=e48e8d76e681d5db92fb1bfdb7a888e6
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Net TV.png" group-title="Smartv",Net TV
-https://127.0.0.1:8080/smartv/NetTV.m3u8?t=1798055446&key=384b53d30a791e6ea3d962753158af08
+https://127.0.0.1:8080/smartv/NetTV.m3u8?t=1798070551&key=eb8e6e9726acbbb76f5d57bd510ec0fa
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Nation.png" group-title="Smartv",Nation
-https://127.0.0.1:8080/smartv/nation_pat.m3u8?t=1798055446&key=9ce67aff93c6318e5c6a05b35671f84a
+https://127.0.0.1:8080/smartv/nation_pat.m3u8?t=1798070551&key=74f4513b82c67b364d34cce3c8fe1cbd
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/国家地理.png" group-title="Smartv",国家地理
-https://127.0.0.1:8080/smartv/natgeohd_twn.m3u8?t=1798055446&key=06d7e350ee7b5a0398964135fcda33d3
+https://127.0.0.1:8080/smartv/natgeohd_twn.m3u8?t=1798070551&key=fee5a493fb35913788eb510b4b7472ce
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/地理野生动物.png" group-title="Smartv",地理野生动物
-https://127.0.0.1:8080/smartv/natgeowildtamil_raj.m3u8?t=1798055446&key=4e27bb572939ca3e7cdb783ac7e7ad2c
+https://127.0.0.1:8080/smartv/natgeowildtamil_raj.m3u8?t=1798070551&key=b41ffb030401f2fa667678344143264c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/野生动物.png" group-title="Smartv",野生动物
-https://127.0.0.1:8080/smartv/natgeowild_twn.m3u8?t=1798055446&key=c751a97e2230a1553e51e1631f42af4a
+https://127.0.0.1:8080/smartv/natgeowild_twn.m3u8?t=1798070551&key=ac28fd39121b0baf7721e841c7709f35
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/地理野生动物.png" group-title="Smartv",地理野生动物
-https://127.0.0.1:8080/smartv/Natgeowild.m3u8?t=1798055446&key=8896dfc0c8ea947cda2e9ef5e78f8dae
+https://127.0.0.1:8080/smartv/Natgeowild.m3u8?t=1798070551&key=419b1e3240c7e162b4dd1651131045e3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/NatGeo Tamil.png" group-title="Smartv",NatGeo Tamil
-https://127.0.0.1:8080/smartv/natgeotamil_raj.m3u8?t=1798055446&key=fbecb933e7017056e2081a52527eb3a9
+https://127.0.0.1:8080/smartv/natgeotamil_raj.m3u8?t=1798070551&key=379b9d05596984be07974f793c9cef78
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/国家地理.png" group-title="Smartv",国家地理
-https://127.0.0.1:8080/smartv/Natgeo.m3u8?t=1798055446&key=04f5369762b4980f434bf2b06fe61cdc
+https://127.0.0.1:8080/smartv/Natgeo.m3u8?t=1798070551&key=b01c5797f4339052c9afde5be7df8ae6
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/More4.png" group-title="Smartv",More4
-https://127.0.0.1:8080/smartv/more4_antik.m3u8?t=1798055446&key=c62e95d5cdd159ec7cc9bec5bb891c98
+https://127.0.0.1:8080/smartv/more4_antik.m3u8?t=1798070551&key=21fd61fa1ac9f2eb187408a5d3356e1f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Momo TV.png" group-title="Smartv",Momo TV
-https://127.0.0.1:8080/smartv/momo1_twn.m3u8?t=1798055446&key=27dfe4e977a51ecad152f2b059121754
+https://127.0.0.1:8080/smartv/momo1_twn.m3u8?t=1798070551&key=c76e9d8a11f8bbdc999b5c9270864980
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/MiaoMi.png" group-title="Smartv",MiaoMi
-https://127.0.0.1:8080/smartv/MiaoMi.m3u8?t=1798055446&key=668827f871f46587298c0e19be140dcc
+https://127.0.0.1:8080/smartv/MiaoMi.m3u8?t=1798070551&key=fab3ca2a4b62182bf4f83960780c4190
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Metro TV.png" group-title="Smartv",Metro TV
-https://127.0.0.1:8080/smartv/metrotv_eko.m3u8?t=1798055446&key=308ec47728515b6d4a483b97a5fbc772
+https://127.0.0.1:8080/smartv/metrotv_eko.m3u8?t=1798070551&key=68b41f0d1832b829a4b63c13a29e59f0
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Makkal TV.png" group-title="Smartv",Makkal TV
-https://127.0.0.1:8080/smartv/Makkaltv.m3u8?t=1798055446&key=03570c26371796fbb47e9f08e38ec7f3
+https://127.0.0.1:8080/smartv/Makkaltv.m3u8?t=1798070551&key=b6b357bbea218a65e34b561aba934196
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/AXNTaiwan.png" group-title="Smartv",AXNTaiwan
-https://127.0.0.1:8080/smartv/axn_twn.m3u8?t=1798055446&key=e214dc3401af7ac2bc6d8956ac329562
+https://127.0.0.1:8080/smartv/axn_twn.m3u8?t=1798070551&key=8db3de5d5232c0acb2738640e2b35b31
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/动物星球.png" group-title="Smartv",动物星球
-https://127.0.0.1:8080/smartv/AnimalPlanet.m3u8?t=1798055446&key=9892991c79b6667646e43786ff0f16ba
+https://127.0.0.1:8080/smartv/AnimalPlanet.m3u8?t=1798070551&key=9b8a5ecb93da68edaad838556ad8575f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/动物星球1.png" group-title="Smartv",动物星球1
-https://127.0.0.1:8080/smartv/animalplanet_twn.m3u8?t=1798055446&key=fbc8b3674a69acfed24a709c9aec886a
+https://127.0.0.1:8080/smartv/animalplanet_twn.m3u8?t=1798070551&key=b9cbf10f2471d9fe91e4cb9101438aed
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Asianet.png" group-title="Smartv",Asianet
-https://127.0.0.1:8080/smartv/asianet_raj.m3u8?t=1798055446&key=62e67cee82e388c1606dbf0bdf64513a
+https://127.0.0.1:8080/smartv/asianet_raj.m3u8?t=1798070551&key=c1d72f805e7f637a4c10cdc91752ec4c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Awani.png" group-title="Smartv",Awani
-https://127.0.0.1:8080/smartv/Awani.m3u8?t=1798055446&key=7d9bfb14515610b38afc2e2331a8652a
+https://127.0.0.1:8080/smartv/Awani.m3u8?t=1798070551&key=e8103deccf38c3ce0b7476fad03cb5ff
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/AxnHD.png" group-title="Smartv",AxnHD
-https://127.0.0.1:8080/smartv/Axn.m3u8?t=1798055446&key=cedffcc221ead71cfae0f17070a895b8
+https://127.0.0.1:8080/smartv/Axn.m3u8?t=1798070551&key=1fe2dd35bcaa6a7bf2fa6ae9dffca750
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Cinemax.png" group-title="Smartv",Cinemax
-https://127.0.0.1:8080/smartv/cinemax_twn.m3u8?t=1798055446&key=d7dce42cc1e9b357053ad2b16bea0bb5
+https://127.0.0.1:8080/smartv/cinemax_twn.m3u8?t=1798070551&key=2374834cdc3c604c6e0b0a7b1372645b
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/CNBC.png" group-title="Smartv",CNBC
-https://127.0.0.1:8080/smartv/cnbc_twn.m3u8?t=1798055446&key=25bae7a10d0a9ff0522d204c390aca52
+https://127.0.0.1:8080/smartv/cnbc_twn.m3u8?t=1798070551&key=28d6c29e7d15491b55ec43987e7b4f17
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/CelestialMoviesHD.png" group-title="Smartv",CelestialMoviesHD
-https://127.0.0.1:8080/smartv/Celestialindo.m3u8?t=1798055446&key=5482a21ae194c082b4a1e84c13ed5a80
+https://127.0.0.1:8080/smartv/Celestialindo.m3u8?t=1798070551&key=10fd341be43f73180b22128a5048810e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Channel3Thailand.png" group-title="Smartv",Channel3Thailand
-https://127.0.0.1:8080/smartv/ch3_pat.m3u8?t=1798055446&key=5024b80407acd827106a801fcb3de6de
+https://127.0.0.1:8080/smartv/ch3_pat.m3u8?t=1798070551&key=bbdbf5ff7da33e88b0645e12a7ae56e8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/DiscoveryAsia.png" group-title="Smartv",DiscoveryAsia
-https://127.0.0.1:8080/smartv/discoverytwn_twn.m3u8?t=1798055446&key=47ce34f9616935a781748308576b3dd0
+https://127.0.0.1:8080/smartv/discoverytwn_twn.m3u8?t=1798070551&key=0dde6c090f7802438f3e79b9cd2107f8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/DiscoveryHD.png" group-title="Smartv",DiscoveryHD
-https://127.0.0.1:8080/smartv/discoveryhd_twn.m3u8?t=1798055446&key=cf9094954507bfe3f2b15f9f7a19882c
+https://127.0.0.1:8080/smartv/discoveryhd_twn.m3u8?t=1798070551&key=8d318ce79299db337e56c312c3d91135
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/DiscoveryKidsTamil.png" group-title="Smartv",DiscoveryKidsTamil
-https://127.0.0.1:8080/smartv/discoverykidtamil_raj.m3u8?t=1798055446&key=c278f6024f280c10f7aee5a63e19f610
+https://127.0.0.1:8080/smartv/discoverykidtamil_raj.m3u8?t=1798070551&key=8d34473e41df0626c138c29b966ae020
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/DiscoveryTurbo.png" group-title="Smartv",DiscoveryTurbo
-https://127.0.0.1:8080/smartv/discoveryturbo_twn.m3u8?t=1798055446&key=c60a650c7196fb28cb245820536778b2
+https://127.0.0.1:8080/smartv/discoveryturbo_twn.m3u8?t=1798070551&key=c3948a02a8aeb82bb8fcd6e910b344bd
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/DiscoveryWorldTamil.png" group-title="Smartv",DiscoveryWorldTamil
-https://127.0.0.1:8080/smartv/discoveryworldtam_raj.m3u8?t=1798055446&key=12adcb5c4b7a595568c23f40b12c7aec
+https://127.0.0.1:8080/smartv/discoveryworldtam_raj.m3u8?t=1798070551&key=00a10e109f86fa9cbf292d3955dd301a
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BBC1.png" group-title="Smartv",BBC1
-https://127.0.0.1:8080/smartv/bbc1_antik.m3u8?t=1798055446&key=735afd1c29da073a83e23b5d2d039a4e
+https://127.0.0.1:8080/smartv/bbc1_antik.m3u8?t=1798070551&key=93f2ad1b5e1eeeada81a346f9a1712c5
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BBC2.png" group-title="Smartv",BBC2
-https://127.0.0.1:8080/smartv/bbc2_antik.m3u8?t=1798055446&key=1abd626b2fa6911dd290ce9f9fc3adac
+https://127.0.0.1:8080/smartv/bbc2_antik.m3u8?t=1798070551&key=00ecd56a6611c36ffa9d22af179cb2e7
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BBCEarthHD.png" group-title="Smartv",BBCEarthHD
-https://127.0.0.1:8080/smartv/bbcearth_twn.m3u8?t=1798055446&key=64f8f26efdeddc175d76d43738d78591
+https://127.0.0.1:8080/smartv/bbcearth_twn.m3u8?t=1798070551&key=abff8fb13b3e35b438698da797148582
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BBCEarthTamil.png" group-title="Smartv",BBCEarthTamil
-https://127.0.0.1:8080/smartv/bbcearthtam_raj.m3u8?t=1798055446&key=33ebe765aed91e6e729a40e24a9e00c6
+https://127.0.0.1:8080/smartv/bbcearthtam_raj.m3u8?t=1798070551&key=b9e6156addd8ded40b0e64dc7e6fd6ab
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BBCWorldNews.png" group-title="Smartv",BBCWorldNews
-https://127.0.0.1:8080/smartv/bbcnews_twn.m3u8?t=1798055446&key=42e2e9d42c067d04f93a2d9278ba9d06
+https://127.0.0.1:8080/smartv/bbcnews_twn.m3u8?t=1798070551&key=27b2d44252de452e7a0badb31dd0045d
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BTESPN.png" group-title="Smartv",BTESPN
-https://127.0.0.1:8080/smartv/btespn.m3u8?t=1798055446&key=300674b135249beaa30f4889b6d4768c
+https://127.0.0.1:8080/smartv/btespn.m3u8?t=1798070551&key=1e4b2d74854848bd3a72c24541b695b6
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BTSports1.png" group-title="Smartv",BTSports1
-https://127.0.0.1:8080/smartv/beeone.m3u8?t=1798055446&key=1c29241795584816b30af7a002b459b7
+https://127.0.0.1:8080/smartv/beeone.m3u8?t=1798070551&key=dc968ddf61d519940e87fe77665b20a3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BTSports3.png" group-title="Smartv",BTSports3
-https://127.0.0.1:8080/smartv/beethree.m3u8?t=1798055446&key=0a8e13f2aef6bf55ac0f81f268eed66f
+https://127.0.0.1:8080/smartv/beethree.m3u8?t=1798070551&key=37ec33b7fc45f4cc901a61c604e14123
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BloombergNews.png" group-title="Smartv",BloombergNews
-https://127.0.0.1:8080/smartv/bloomberg_twn.m3u8?t=1798055446&key=436644264c0fb66ffe732aef412688f0
+https://127.0.0.1:8080/smartv/bloomberg_twn.m3u8?t=1798070551&key=2d6c194253d7d5e31b4a69e7053a3738
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Boomerang.png" group-title="Smartv",Boomerang
-https://127.0.0.1:8080/smartv/Boomerang.m3u8?t=1798055446&key=f92cc55a586177ec50ec473e8f79e1c2
+https://127.0.0.1:8080/smartv/Boomerang.m3u8?t=1798070551&key=7f2f3c3687fe9a797a25d71738a388a8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/CBBC.png" group-title="Smartv",CBBC
-https://127.0.0.1:8080/smartv/cbbc_antik.m3u8?t=1798055446&key=ef59d2962de17df4daf60b36a3ecf87d
+https://127.0.0.1:8080/smartv/cbbc_antik.m3u8?t=1798070551&key=db42cf8db2cc6a94097944d6181c66da
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/CBSHD.png" group-title="Smartv",CBSHD
-https://127.0.0.1:8080/smartv/cbshd_glo.m3u8?t=1798055446&key=bf39d88c45bac9fbe6bdd1e6ce78b441
+https://127.0.0.1:8080/smartv/cbshd_glo.m3u8?t=1798070551&key=f59406e9aad7c98b175d480dfb98d871
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/CBSNHD.png" group-title="Smartv",CBSNHD
-https://127.0.0.1:8080/smartv/cbsn_glo.m3u8?t=1798055446&key=babbdb6987df807c21bb6cc0c2cef0cd
+https://127.0.0.1:8080/smartv/cbsn_glo.m3u8?t=1798070551&key=2f65beb208f901cb716955d29cedc110
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Muslim TV.png" group-title="Smartv",Muslim TV
-https://127.0.0.1:8080/smartv/MuslimTV.m3u8?t=1798055446&key=e5c8d314db4da737f5cd76ac8c669e83
+https://127.0.0.1:8080/smartv/MuslimTV.m3u8?t=1798070551&key=4dfe85d419c7a89f60313a25ec92803b
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/itv1.png" group-title="Smartv",itv1
-https://127.0.0.1:8080/smartv/itv1_antik.m3u8?t=1798055446&key=155f6790e315001cb912aff002b8d686
+https://127.0.0.1:8080/smartv/itv1_antik.m3u8?t=1798070551&key=36a01cb5e59e80d6eb06e2b754066d6f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/tvNMovie.png" group-title="Smartv",tvNMovie
-https://127.0.0.1:8080/smartv/Tvnmovie.m3u8?t=1798055446&key=bad505067c43a8be98a03518b51650c7
+https://127.0.0.1:8080/smartv/Tvnmovie.m3u8?t=1798070551&key=367da23067d907788a4a7f19f8e29c22
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TVN.png" group-title="Smartv",TVN
-https://127.0.0.1:8080/smartv/TVN.m3u8?t=1798055446&key=3e8442ef8e8146669f1b40f97d4fe556
+https://127.0.0.1:8080/smartv/TVN.m3u8?t=1798070551&key=111c8107eba15984d10e0175de7bee1a
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/RTHK32.png" group-title="Smartv",RTHK32
-https://127.0.0.1:8080/smartv/rhk32_twn.m3u8?t=1798055446&key=c3081da8bccf71f806c8a2fbf0911464
+https://127.0.0.1:8080/smartv/rhk32_twn.m3u8?t=1798070551&key=f19bbaef6be01f34b2cb0e58fa6b7d67
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/RTHK31.png" group-title="Smartv",RTHK31
-https://127.0.0.1:8080/smartv/rhk31_twn.m3u8?t=1798055446&key=17eb0558dc46055bc68ea97a75a626f7
+https://127.0.0.1:8080/smartv/rhk31_twn.m3u8?t=1798070551&key=38ccd1695352ad899cc1dacd7c7f54d5
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/J2.png" group-title="Smartv",J2
-https://127.0.0.1:8080/smartv/j2_twn.m3u8?t=1798055446&key=68643f9584f801b112be1a0b85ad38b3
+https://127.0.0.1:8080/smartv/j2_twn.m3u8?t=1798070551&key=d1c2b4227e9778e1a6ef8fdeb86972f3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/无线财经资讯.png" group-title="Smartv",无线财经资讯
-https://127.0.0.1:8080/smartv/tvbcaijing_twn.m3u8?t=1798055446&key=9a8b80e6f9e0cebfa98d5674a14e40ac
+https://127.0.0.1:8080/smartv/tvbcaijing_twn.m3u8?t=1798070551&key=2e8722d04ca73af554c5650af72697ba
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/民视第一.png" group-title="Smartv",民视第一
-https://127.0.0.1:8080/smartv/lunghuajingdian_twn.m3u8?t=1798055446&key=9824928deb123d9d02b9c44d1238731e
+https://127.0.0.1:8080/smartv/lunghuajingdian_twn.m3u8?t=1798070551&key=f9681fb337c7e1a29c511a56fe147d1e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/龙华偶像.png" group-title="Smartv",龙华偶像
-https://127.0.0.1:8080/smartv/lunghuaidol_twn.m3u8?t=1798055446&key=db497eaa816b34490dec21789f9fc8ee
+https://127.0.0.1:8080/smartv/lunghuaidol_twn.m3u8?t=1798070551&key=06f2970cf826e4b314dcb6bdfa60a12f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/龙华卡通.png" group-title="Smartv",龙华卡通
-https://127.0.0.1:8080/smartv/jingtiancartoon_twn.m3u8?t=1798055446&key=626c6a01c3e4f93b4ba90a82ea5ccd50
+https://127.0.0.1:8080/smartv/jingtiancartoon_twn.m3u8?t=1798070551&key=44e0cb5cb7feb98a1d3ad692c820a66f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/非凡新闻.png" group-title="Smartv",非凡新闻
-https://127.0.0.1:8080/smartv/feifannews_twn.m3u8?t=1798055446&key=188b863145c1c8febe8903af9b302e6d
+https://127.0.0.1:8080/smartv/feifannews_twn.m3u8?t=1798070551&key=340316db485d9d73bf79ce8a31402a0c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/美食星球.png" group-title="Smartv",美食星球
-https://127.0.0.1:8080/smartv/foodplanet_twn.m3u8?t=1798055446&key=f8166038005a9732fc821a1060294707
+https://127.0.0.1:8080/smartv/foodplanet_twn.m3u8?t=1798070551&key=6c6259e708ea33df20a32d5b228bbbee
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Arirang.png" group-title="Smartv",Arirang
-https://127.0.0.1:8080/smartv/arirang_twn.m3u8?t=1798055446&key=420f68abffdb883e81db447eac27045f
+https://127.0.0.1:8080/smartv/arirang_twn.m3u8?t=1798070551&key=04846d51d61bc7cdb524510ee97f801d
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/爱尔达体育2.png" group-title="Smartv",爱尔达体育2
-https://127.0.0.1:8080/smartv/eltasport2_twn.m3u8?t=1798055446&key=2dbc45f1a63c63cd6f03e1455a4ff74f
+https://127.0.0.1:8080/smartv/eltasport2_twn.m3u8?t=1798070551&key=528287e57616cdd84b21cb0b3bbcf7e1
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/爱尔达体育1.png" group-title="Smartv",爱尔达体育1
-https://127.0.0.1:8080/smartv/eltasport_twn.m3u8?t=1798055446&key=95af3aaf7f0ffb57044aa09c76d1c26e
+https://127.0.0.1:8080/smartv/eltasport_twn.m3u8?t=1798070551&key=3f8f376410c532e4c4fd0be04ebc770e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/民视新闻.png" group-title="Smartv",民视新闻
-https://127.0.0.1:8080/smartv/ftvnew_taiwan.m3u8?t=1798055446&key=46fbc27a5ef003d291d0d0c50582247c
+https://127.0.0.1:8080/smartv/ftvnew_taiwan.m3u8?t=1798070551&key=e48e39db19e38280b94278f5389158c6
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/民视台湾.png" group-title="Smartv",民视台湾
-https://127.0.0.1:8080/smartv/ftvtaiwan_twn.m3u8?t=1798055446&key=41b297f7ec8f31c3f1210c88b18a6c46
+https://127.0.0.1:8080/smartv/ftvtaiwan_twn.m3u8?t=1798070551&key=a9fd65e884b2a0a9678be2a4c97c08ec
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/民视.png" group-title="Smartv",民视
-https://127.0.0.1:8080/smartv/ftvhd_taiwan.m3u8?t=1798055446&key=bd8f4d0a7a6223a679a42406c6470951
+https://127.0.0.1:8080/smartv/ftvhd_taiwan.m3u8?t=1798070551&key=0d649dca3cf549770cd26ec05f8ef749
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/年代新闻.png" group-title="Smartv",年代新闻
-https://127.0.0.1:8080/smartv/niandainews_twn.m3u8?t=1798055446&key=1f3918cbfaf89c1ce1a545f19d1716b6
+https://127.0.0.1:8080/smartv/niandainews_twn.m3u8?t=1798070551&key=c408b811a59c3c01511e0878f41d7e06
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/好消息 2.png" group-title="Smartv",好消息 2
-https://127.0.0.1:8080/smartv/good2_twn.m3u8?t=1798055446&key=b75a03ce70cacfe2c026e207290339a5
+https://127.0.0.1:8080/smartv/good2_twn.m3u8?t=1798070551&key=2e1478f06d364b53d1d73ced89178fbd
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/大爱1台.png" group-title="Smartv",大爱1台
-https://127.0.0.1:8080/smartv/daai_twn.m3u8?t=1798055446&key=88a5cd354655f4796c74a22faa016b19
+https://127.0.0.1:8080/smartv/daai_twn.m3u8?t=1798070551&key=ee2cffa7fed7db1049a7cc221bfc1040
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/博斯高球2.png" group-title="Smartv",博斯高球2
-https://127.0.0.1:8080/smartv/bosigolf2_twn.m3u8?t=1798055446&key=607558318fdb6bf3abbfb40c6d5218ea
+https://127.0.0.1:8080/smartv/bosigolf2_twn.m3u8?t=1798070551&key=be96e5e29f8f33ff2ae79f52531036aa
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/博斯运动 2.png" group-title="Smartv",博斯运动 2
-https://127.0.0.1:8080/smartv/bosisport2_twn.m3u8?t=1798055446&key=ae46d0fead0d43d27a3dd21be091d916
+https://127.0.0.1:8080/smartv/bosisport2_twn.m3u8?t=1798070551&key=d030e8544e1bf01ea790c7334f944434
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/博斯运动 1.png" group-title="Smartv",博斯运动 1
-https://127.0.0.1:8080/smartv/bosisport1_twn.m3u8?t=1798055446&key=017e8829593674244138a7849cd16f8c
+https://127.0.0.1:8080/smartv/bosisport1_twn.m3u8?t=1798070551&key=007169c945ca5bcc77b147c3d00b2e19
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/博斯网球.png" group-title="Smartv",博斯网球
-https://127.0.0.1:8080/smartv/bositennis_twn.m3u8?t=1798055446&key=bf250e931224d87dfbe7a41bbc76de20
+https://127.0.0.1:8080/smartv/bositennis_twn.m3u8?t=1798070551&key=406ca1fdff1a17641ac8e419d0f92d0b
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/华视.png" group-title="Smartv",华视
-https://127.0.0.1:8080/smartv/ctshd_twn.m3u8?t=1798055446&key=35edfa36492d68435b3b68a233a7e288
+https://127.0.0.1:8080/smartv/ctshd_twn.m3u8?t=1798070551&key=d4a7ee4ff1278b36cb4a55fa55072e2a
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/公视.png" group-title="Smartv",公视
-https://127.0.0.1:8080/smartv/ctv_taiwan.m3u8?t=1798055446&key=4f3b6c41000bd0cf637616e55305687d
+https://127.0.0.1:8080/smartv/ctv_taiwan.m3u8?t=1798070551&key=5e8d1b0d280fe3299a8609492312c3a1
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/八大综合.png" group-title="Smartv",八大综合
-https://127.0.0.1:8080/smartv/badazhonghe.m3u8?t=1798055446&key=ca734c308bacd6474cb69dc920acbfd1
+https://127.0.0.1:8080/smartv/badazhonghe.m3u8?t=1798070551&key=40ccc806e3c0fbbdd76030564bcc80e2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中视新闻.png" group-title="Smartv",中视新闻
-https://127.0.0.1:8080/smartv/zhongshinews_twn.m3u8?t=1798055446&key=0d76ed962c893cc4cd8d886645840236
+https://127.0.0.1:8080/smartv/zhongshinews_twn.m3u8?t=1798070551&key=47d8f2f2d9b9e9126751b9b0328b0aa3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中视.png" group-title="Smartv",中视
-https://127.0.0.1:8080/smartv/zhongshihd_twn.m3u8?t=1798055446&key=fca4594e7022ac73865a8cc4627f9c17
+https://127.0.0.1:8080/smartv/zhongshihd_twn.m3u8?t=1798070551&key=0d724dc023583fe8fa2376e406edf7b4
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中天新闻.png" group-title="Smartv",中天新闻
-https://127.0.0.1:8080/smartv/ctinews.m3u8?t=1798055446&key=ab01a20470acb56f47a68aec3a0aec37
+https://127.0.0.1:8080/smartv/ctinews.m3u8?t=1798070551&key=02c6d3a8161efcc471e1066198080028
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中天娱乐.png" group-title="Smartv",中天娱乐
-https://127.0.0.1:8080/smartv/ctient.m3u8?t=1798055446&key=613feac61c886ef57fa09cc144d6c61f
+https://127.0.0.1:8080/smartv/ctient.m3u8?t=1798070551&key=0c7d46c9baeda455974f820bbc34d642
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中天亚洲.png" group-title="Smartv",中天亚洲
-https://127.0.0.1:8080/smartv/ctiasia_twn.m3u8?t=1798055446&key=b6101137d7b7e6f5283bb90097a386a5
+https://127.0.0.1:8080/smartv/ctiasia_twn.m3u8?t=1798070551&key=ef7c3c720c39cb97d16afd6690f0b9a3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/东森超视.png" group-title="Smartv",东森超视
-https://127.0.0.1:8080/smartv/ettvsuper.m3u8?t=1798055446&key=2436f016068d6b133fb235c5bbf82914
+https://127.0.0.1:8080/smartv/ettvsuper.m3u8?t=1798070551&key=6953c3dc4ca71491522e2c9e0e1def33
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/东森财经新闻.png" group-title="Smartv",东森财经新闻
-https://127.0.0.1:8080/smartv/ettvcaijing_twn.m3u8?t=1798055446&key=9b46e0eea0bebf2b80120d2856b844a9
+https://127.0.0.1:8080/smartv/ettvcaijing_twn.m3u8?t=1798070551&key=220fbab589d432da327ba794bdeedaa6
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/东森戏剧.png" group-title="Smartv",东森戏剧
-https://127.0.0.1:8080/smartv/ettvdrama.m3u8?t=1798055446&key=a35cec1094cb972ad2257c9a05fe8b0e
+https://127.0.0.1:8080/smartv/ettvdrama.m3u8?t=1798070551&key=88b1d56e6de5a0dff9b2d13d53dce9b1
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/三立综合.png" group-title="Smartv",三立综合
-https://127.0.0.1:8080/smartv/sanlizhonghe.m3u8?t=1798055446&key=1fe1902bc1bda5384738c4031cc30cd4
+https://127.0.0.1:8080/smartv/sanlizhonghe.m3u8?t=1798070551&key=5c0ac7d0ebe6f6f05d0783d979a62277
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/三立戏剧.png" group-title="Smartv",三立戏剧
-https://127.0.0.1:8080/smartv/sanlixiju_twn.m3u8?t=1798055446&key=a7cb8ce286b4531b2b4ddf4ecf27d3a8
+https://127.0.0.1:8080/smartv/sanlixiju_twn.m3u8?t=1798070551&key=d33b0c447d93c84da30ee1cd602f127c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/东森电影.png" group-title="Smartv",东森电影
-https://127.0.0.1:8080/smartv/ettvmovie.m3u8?t=1798055446&key=b290fac145cce0ac0b349914fa79c0fc
+https://127.0.0.1:8080/smartv/ettvmovie.m3u8?t=1798070551&key=0a20e0ac8d3b75b35bcf17d889eb5cd5
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/东森综合.png" group-title="Smartv",东森综合
-https://127.0.0.1:8080/smartv/ettvzhonghe.m3u8?t=1798055446&key=e6d5250429f570cd23ba31e953c11b8a
+https://127.0.0.1:8080/smartv/ettvzhonghe.m3u8?t=1798070551&key=b7dff31ade1d044d1fe7c020b18384d4
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中天综合.png" group-title="Smartv",中天综合
-https://127.0.0.1:8080/smartv/ctizhonghe.m3u8?t=1798055446&key=d052125dca3195308554dfc07f94d81d
+https://127.0.0.1:8080/smartv/ctizhonghe.m3u8?t=1798070551&key=35670593be5669701799b8ab7b8ada04
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/八大综合.png" group-title="Smartv",八大综合
-https://127.0.0.1:8080/smartv/badazhonghe.m3u8?t=1798055446&key=ca734c308bacd6474cb69dc920acbfd1
+https://127.0.0.1:8080/smartv/badazhonghe.m3u8?t=1798070551&key=40ccc806e3c0fbbdd76030564bcc80e2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/八大戏剧.png" group-title="Smartv",八大戏剧
-https://127.0.0.1:8080/smartv/badadrama.m3u8?t=1798055446&key=3b9335fdcd3487187cb47af0309cfbc9
+https://127.0.0.1:8080/smartv/badadrama.m3u8?t=1798070551&key=1360f52a54e91d87e019831f6af882cd
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/八大第一.png" group-title="Smartv",八大第一
-https://127.0.0.1:8080/smartv/badafirst.m3u8?t=1798055446&key=56ce8f45106eeb8d337970c7eb759f9d
+https://127.0.0.1:8080/smartv/badafirst.m3u8?t=1798070551&key=c45796a42dc6f202584ddf1e5b8fc01a
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/八大第一.png" group-title="Smartv",八大第一
-https://127.0.0.1:8080/smartv/badafirst.m3u8?t=1798055446&key=56ce8f45106eeb8d337970c7eb759f9d
+https://127.0.0.1:8080/smartv/badafirst.m3u8?t=1798070551&key=c45796a42dc6f202584ddf1e5b8fc01a
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/小太阳.png" group-title="Smartv",小太阳
-https://127.0.0.1:8080/smartv/Xiaotaiyang.m3u8?t=1798055446&key=d3f6c8b460ea3e72c087473a9361ca43
+https://127.0.0.1:8080/smartv/Xiaotaiyang.m3u8?t=1798070551&key=eb7f2b7c884330910851f4748b713b07
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/靖天卡通.png" group-title="Smartv",靖天卡通
-https://127.0.0.1:8080/smartv/jingtiancartoon_twn.m3u8?t=1798055446&key=626c6a01c3e4f93b4ba90a82ea5ccd50
+https://127.0.0.1:8080/smartv/jingtiancartoon_twn.m3u8?t=1798070551&key=44e0cb5cb7feb98a1d3ad692c820a66f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/靖天国际.png" group-title="Smartv",靖天国际
-https://127.0.0.1:8080/smartv/jingtianintl_twn.m3u8?t=1798055446&key=e640b88d2ee78f3043e2f0c1d16a2cec
+https://127.0.0.1:8080/smartv/jingtianintl_twn.m3u8?t=1798070551&key=15bc7cd9748116dfbf8a20eae712ab04
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TVBS News.png" group-title="Smartv",TVBS News
-https://127.0.0.1:8080/smartv/tvbs_n.m3u8?t=1798055446&key=19be316dc55379cd409559601a613965
+https://127.0.0.1:8080/smartv/tvbs_n.m3u8?t=1798070551&key=37c0214eab7c7ecee92e6a2989db42d2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TVBS.png" group-title="Smartv",TVBS
-https://127.0.0.1:8080/smartv/tvbs.m3u8?t=1798055446&key=59c374edc59c6d38e83e1e860d6d1114
+https://127.0.0.1:8080/smartv/tvbs.m3u8?t=1798070551&key=bd53b400bae253234f7650be9634d45e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/EYETV戏剧.png" group-title="Smartv",EYETV戏剧
-https://127.0.0.1:8080/smartv/eyetvxiju_twn.m3u8?t=1798055446&key=23d98c8b30b860e42f5b44e0c80082d5
+https://127.0.0.1:8080/smartv/eyetvxiju_twn.m3u8?t=1798070551&key=06383555d777eef43c71adaf09a433db
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/EYETV旅游.png" group-title="Smartv",EYETV旅游
-https://127.0.0.1:8080/smartv/eyetvtravel_twn.m3u8?t=1798055446&key=93fb746edd6578ef9ec919fb02827c4b
+https://127.0.0.1:8080/smartv/eyetvtravel_twn.m3u8?t=1798070551&key=5943739bc2d82ef6ec759f0771e61afd
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TVBS欢乐.png" group-title="Smartv",TVBS欢乐
-https://127.0.0.1:8080/smartv/tvbshuanle_twn.m3u8?t=1798055446&key=43ff2118336caa357af8a8c1cc141e35
+https://127.0.0.1:8080/smartv/tvbshuanle_twn.m3u8?t=1798070551&key=f572e7e6f7a06a470e2c5ebc49a12b46
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Viu6.png" group-title="Smartv",Viu6
-https://127.0.0.1:8080/smartv/viusix_twn.m3u8?t=1798055446&key=ebcc9ae5b636f43fae2900c99722ef58
+https://127.0.0.1:8080/smartv/viusix_twn.m3u8?t=1798070551&key=3719aac50bf66060747b07dcb39095c3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/国家地理.png" group-title="Smartv",国家地理
-https://127.0.0.1:8080/smartv/natgeohd_twn.m3u8?t=1798055446&key=06d7e350ee7b5a0398964135fcda33d3
+https://127.0.0.1:8080/smartv/natgeohd_twn.m3u8?t=1798070551&key=fee5a493fb35913788eb510b4b7472ce
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/野生动物.png" group-title="Smartv",野生动物
-https://127.0.0.1:8080/smartv/natgeowild_twn.m3u8?t=1798055446&key=c751a97e2230a1553e51e1631f42af4a
+https://127.0.0.1:8080/smartv/natgeowild_twn.m3u8?t=1798070551&key=ac28fd39121b0baf7721e841c7709f35
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Momo TV.png" group-title="Smartv",Momo TV
-https://127.0.0.1:8080/smartv/momo1_twn.m3u8?t=1798055446&key=27dfe4e977a51ecad152f2b059121754
+https://127.0.0.1:8080/smartv/momo1_twn.m3u8?t=1798070551&key=c76e9d8a11f8bbdc999b5c9270864980
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/亚洲旅游.png" group-title="Smartv",亚洲旅游
-https://127.0.0.1:8080/smartv/asiatravel_twn.m3u8?t=1798055446&key=1ce14f0190a88739a3a7d849221db9a5
+https://127.0.0.1:8080/smartv/asiatravel_twn.m3u8?t=1798070551&key=a3637036884a4682c75da10960f2b882
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/AXNTaiwan.png" group-title="Smartv",AXNTaiwan
-https://127.0.0.1:8080/smartv/axn_twn.m3u8?t=1798055446&key=e214dc3401af7ac2bc6d8956ac329562
+https://127.0.0.1:8080/smartv/axn_twn.m3u8?t=1798070551&key=8db3de5d5232c0acb2738640e2b35b31
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/动物星球1.png" group-title="Smartv",动物星球1
-https://127.0.0.1:8080/smartv/animalplanet_twn.m3u8?t=1798055446&key=fbc8b3674a69acfed24a709c9aec886a
+https://127.0.0.1:8080/smartv/animalplanet_twn.m3u8?t=1798070551&key=b9cbf10f2471d9fe91e4cb9101438aed
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/CINEMAX.png" group-title="Smartv",CINEMAX
-https://127.0.0.1:8080/smartv/cinemax_twn.m3u8?t=1798055446&key=d7dce42cc1e9b357053ad2b16bea0bb5
+https://127.0.0.1:8080/smartv/cinemax_twn.m3u8?t=1798070551&key=2374834cdc3c604c6e0b0a7b1372645b
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/CNBC.png" group-title="Smartv",CNBC
-https://127.0.0.1:8080/smartv/cnbc_twn.m3u8?t=1798055446&key=25bae7a10d0a9ff0522d204c390aca52
+https://127.0.0.1:8080/smartv/cnbc_twn.m3u8?t=1798070551&key=28d6c29e7d15491b55ec43987e7b4f17
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/DiscoveryAsia.png" group-title="Smartv",DiscoveryAsia
-https://127.0.0.1:8080/smartv/discoverytwn_twn.m3u8?t=1798055446&key=47ce34f9616935a781748308576b3dd0
+https://127.0.0.1:8080/smartv/discoverytwn_twn.m3u8?t=1798070551&key=0dde6c090f7802438f3e79b9cd2107f8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/DiscoveryHD.png" group-title="Smartv",DiscoveryHD
-https://127.0.0.1:8080/smartv/discoveryhd_twn.m3u8?t=1798055446&key=cf9094954507bfe3f2b15f9f7a19882c
+https://127.0.0.1:8080/smartv/discoveryhd_twn.m3u8?t=1798070551&key=8d318ce79299db337e56c312c3d91135
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/DiscoveryTurbo.png" group-title="Smartv",DiscoveryTurbo
-https://127.0.0.1:8080/smartv/discoveryturbo_twn.m3u8?t=1798055446&key=c60a650c7196fb28cb245820536778b2
+https://127.0.0.1:8080/smartv/discoveryturbo_twn.m3u8?t=1798070551&key=c3948a02a8aeb82bb8fcd6e910b344bd
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BBCEarthHD.png" group-title="Smartv",BBCEarthHD
-https://127.0.0.1:8080/smartv/bbcearth_twn.m3u8?t=1798055446&key=64f8f26efdeddc175d76d43738d78591
+https://127.0.0.1:8080/smartv/bbcearth_twn.m3u8?t=1798070551&key=abff8fb13b3e35b438698da797148582
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BBCWorldNews.png" group-title="Smartv",BBCWorldNews
-https://127.0.0.1:8080/smartv/bbcnews_twn.m3u8?t=1798055446&key=42e2e9d42c067d04f93a2d9278ba9d06
+https://127.0.0.1:8080/smartv/bbcnews_twn.m3u8?t=1798070551&key=27b2d44252de452e7a0badb31dd0045d
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BloombergNews.png" group-title="Smartv",BloombergNews
-https://127.0.0.1:8080/smartv/bloomberg_twn.m3u8?t=1798055446&key=436644264c0fb66ffe732aef412688f0
+https://127.0.0.1:8080/smartv/bloomberg_twn.m3u8?t=1798070551&key=2d6c194253d7d5e31b4a69e7053a3738
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/CBSHD.png" group-title="Smartv",CBSHD
-https://127.0.0.1:8080/smartv/cbshd_glo.m3u8?t=1798055446&key=bf39d88c45bac9fbe6bdd1e6ce78b441
+https://127.0.0.1:8080/smartv/cbshd_glo.m3u8?t=1798070551&key=f59406e9aad7c98b175d480dfb98d871
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/CBSNHD.png" group-title="Smartv",CBSNHD
-https://127.0.0.1:8080/smartv/cbsn_glo.m3u8?t=1798055446&key=babbdb6987df807c21bb6cc0c2cef0cd
+https://127.0.0.1:8080/smartv/cbsn_glo.m3u8?t=1798070551&key=2f65beb208f901cb716955d29cedc110
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/ABCNews.png" group-title="Smartv",ABCNews
-https://127.0.0.1:8080/smartv/abcnews_glo.m3u8?t=1798055446&key=cb655a3536d45049ad125f99d855b251
+https://127.0.0.1:8080/smartv/abcnews_glo.m3u8?t=1798070551&key=f31df29688b5abea68bb0cad436d1bdc
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BabyTV.png" group-title="Smartv",BabyTV
-https://127.0.0.1:8080/smartv/babytv_twn.m3u8?t=1798055446&key=de1a3fdbb920691c2368f80da358bdab
+https://127.0.0.1:8080/smartv/babytv_twn.m3u8?t=1798070551&key=4bb5e8255afd18d3c2bb1e2784aa4b4c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/CBSNews.png" group-title="Smartv",CBSNews
-https://127.0.0.1:8080/smartv/cbsn_glo.m3u8?t=1798055446&key=babbdb6987df807c21bb6cc0c2cef0cd
+https://127.0.0.1:8080/smartv/cbsn_glo.m3u8?t=1798070551&key=2f65beb208f901cb716955d29cedc110
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/CNN.png" group-title="Smartv",CNN
-https://127.0.0.1:8080/smartv/cnn_twn.m3u8?t=1798055446&key=42b99c3eb481815b09fa68ce59c7759c
+https://127.0.0.1:8080/smartv/cnn_twn.m3u8?t=1798070551&key=f30dfd057b957d9f20ebea57f7ad5f64
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/DiscoveryAsia.png" group-title="Smartv",DiscoveryAsia
-https://127.0.0.1:8080/smartv/discoverytwn_twn.m3u8?t=1798055446&key=47ce34f9616935a781748308576b3dd0
+https://127.0.0.1:8080/smartv/discoverytwn_twn.m3u8?t=1798070551&key=0dde6c090f7802438f3e79b9cd2107f8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/ELEVEN体育1.png" group-title="Smartv",ELEVEN体育1
-https://127.0.0.1:8080/smartv/golfchannel_twn.m3u8?t=1798055446&key=da5097cd8312670dd9de24d2222ae36f
+https://127.0.0.1:8080/smartv/golfchannel_twn.m3u8?t=1798070551&key=6cc591c1a5ba363e18ca508fe0dadd93
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/EYETV戏剧.png" group-title="Smartv",EYETV戏剧
-https://127.0.0.1:8080/smartv/eyetvxiju_twn.m3u8?t=1798055446&key=23d98c8b30b860e42f5b44e0c80082d5
+https://127.0.0.1:8080/smartv/eyetvxiju_twn.m3u8?t=1798070551&key=06383555d777eef43c71adaf09a433db
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/FoxNews.png" group-title="Smartv",FoxNews
-https://127.0.0.1:8080/smartv/foxnews_twn.m3u8?t=1798055446&key=3afb43c3ff55a3cf8ca30a29f6b77a59
+https://127.0.0.1:8080/smartv/foxnews_twn.m3u8?t=1798070551&key=b19414247a66c60595dd0da89d737fb3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/GOODTV真理.png" group-title="Smartv",GOODTV真理
-https://127.0.0.1:8080/smartv/good2_twn.m3u8?t=1798055446&key=b75a03ce70cacfe2c026e207290339a5
+https://127.0.0.1:8080/smartv/good2_twn.m3u8?t=1798070551&key=2e1478f06d364b53d1d73ced89178fbd
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/HBO家庭.png" group-title="Smartv",HBO家庭
-https://127.0.0.1:8080/smartv/fyi_twn.m3u8?t=1798055446&key=2cb1caad85674058e09ea5c08bd40758
+https://127.0.0.1:8080/smartv/fyi_twn.m3u8?t=1798070551&key=264ac405b7fd5e9d17445d25981d68eb
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/RTHK32.png" group-title="Smartv",RTHK32
-https://127.0.0.1:8080/smartv/rhk32_twn.m3u8?t=1798055446&key=c3081da8bccf71f806c8a2fbf0911464
+https://127.0.0.1:8080/smartv/rhk32_twn.m3u8?t=1798070551&key=f19bbaef6be01f34b2cb0e58fa6b7d67
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TVBS新闻.png" group-title="Smartv",TVBS新闻
-https://127.0.0.1:8080/smartv/tvbs_n.m3u8?t=1798055446&key=19be316dc55379cd409559601a613965
+https://127.0.0.1:8080/smartv/tvbs_n.m3u8?t=1798070551&key=37c0214eab7c7ecee92e6a2989db42d2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TVBS欢乐.png" group-title="Smartv",TVBS欢乐
-https://127.0.0.1:8080/smartv/tvbshuanle_twn.m3u8?t=1798055446&key=43ff2118336caa357af8a8c1cc141e35
+https://127.0.0.1:8080/smartv/tvbshuanle_twn.m3u8?t=1798070551&key=f572e7e6f7a06a470e2c5ebc49a12b46
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/WWE.png" group-title="Smartv",WWE
-https://127.0.0.1:8080/smartv/wwe_twn.m3u8?t=1798055446&key=c6110278df2919cf2ecd083d1c97ea1a
+https://127.0.0.1:8080/smartv/wwe_twn.m3u8?t=1798070551&key=45512985aa54c651e4dd592476bbfffd
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/三立台湾.png" group-title="Smartv",三立台湾
-https://127.0.0.1:8080/smartv/sanlitaiwan.m3u8?t=1798055446&key=f5ceac9325d9812764e713e02853e897
+https://127.0.0.1:8080/smartv/sanlitaiwan.m3u8?t=1798070551&key=64d8664cd804c864bef962010940ce14
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/三立戏剧.png" group-title="Smartv",三立戏剧
-https://127.0.0.1:8080/smartv/sanlixiju_twn.m3u8?t=1798055446&key=a7cb8ce286b4531b2b4ddf4ecf27d3a8
+https://127.0.0.1:8080/smartv/sanlixiju_twn.m3u8?t=1798070551&key=d33b0c447d93c84da30ee1cd602f127c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/三立综合.png" group-title="Smartv",三立综合
-https://127.0.0.1:8080/smartv/sanlizhonghe.m3u8?t=1798055446&key=1fe1902bc1bda5384738c4031cc30cd4
+https://127.0.0.1:8080/smartv/sanlizhonghe.m3u8?t=1798070551&key=5c0ac7d0ebe6f6f05d0783d979a62277
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中天亚洲.png" group-title="Smartv",中天亚洲
-https://127.0.0.1:8080/smartv/ctiasia_twn.m3u8?t=1798055446&key=b6101137d7b7e6f5283bb90097a386a5
+https://127.0.0.1:8080/smartv/ctiasia_twn.m3u8?t=1798070551&key=ef7c3c720c39cb97d16afd6690f0b9a3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中天娱乐.png" group-title="Smartv",中天娱乐
-https://127.0.0.1:8080/smartv/ctient.m3u8?t=1798055446&key=613feac61c886ef57fa09cc144d6c61f
+https://127.0.0.1:8080/smartv/ctient.m3u8?t=1798070551&key=0c7d46c9baeda455974f820bbc34d642
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中视新闻.png" group-title="Smartv",中视新闻
-https://127.0.0.1:8080/smartv/zhongshinews_twn.m3u8?t=1798055446&key=0d76ed962c893cc4cd8d886645840236
+https://127.0.0.1:8080/smartv/zhongshinews_twn.m3u8?t=1798070551&key=47d8f2f2d9b9e9126751b9b0328b0aa3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中视新闻.png" group-title="Smartv",中视新闻
-https://127.0.0.1:8080/smartv/zhongshinews_twn.m3u8?t=1798055446&key=0d76ed962c893cc4cd8d886645840236
+https://127.0.0.1:8080/smartv/zhongshinews_twn.m3u8?t=1798070551&key=47d8f2f2d9b9e9126751b9b0328b0aa3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/中视经典.png" group-title="Smartv",中视经典
-https://127.0.0.1:8080/smartv/zhongshi_twn.m3u8?t=1798055446&key=addf42b1f9aebf4e5f5c3173d49c2332
+https://127.0.0.1:8080/smartv/zhongshi_twn.m3u8?t=1798070551&key=66ec7a713c6117b1d93121c5e839bf9d
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/亚洲旅游.png" group-title="Smartv",亚洲旅游
-https://127.0.0.1:8080/smartv/asiatravel_twn.m3u8?t=1798055446&key=1ce14f0190a88739a3a7d849221db9a5
+https://127.0.0.1:8080/smartv/asiatravel_twn.m3u8?t=1798070551&key=a3637036884a4682c75da10960f2b882
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/八大戏剧.png" group-title="Smartv",八大戏剧
-https://127.0.0.1:8080/smartv/badadrama.m3u8?t=1798055446&key=3b9335fdcd3487187cb47af0309cfbc9
+https://127.0.0.1:8080/smartv/badadrama.m3u8?t=1798070551&key=1360f52a54e91d87e019831f6af882cd
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/八大第一.png" group-title="Smartv",八大第一
-https://127.0.0.1:8080/smartv/badafirst.m3u8?t=1798055446&key=56ce8f45106eeb8d337970c7eb759f9d
+https://127.0.0.1:8080/smartv/badafirst.m3u8?t=1798070551&key=c45796a42dc6f202584ddf1e5b8fc01a
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/八大综合.png" group-title="Smartv",八大综合
-https://127.0.0.1:8080/smartv/badazhonghe.m3u8?t=1798055446&key=ca734c308bacd6474cb69dc920acbfd1
+https://127.0.0.1:8080/smartv/badazhonghe.m3u8?t=1798070551&key=40ccc806e3c0fbbdd76030564bcc80e2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/公视.png" group-title="Smartv",公视
-https://127.0.0.1:8080/smartv/ctv_taiwan.m3u8?t=1798055446&key=4f3b6c41000bd0cf637616e55305687d
+https://127.0.0.1:8080/smartv/ctv_taiwan.m3u8?t=1798070551&key=5e8d1b0d280fe3299a8609492312c3a1
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/动物星球.png" group-title="Smartv",动物星球
-https://127.0.0.1:8080/smartv/animalplanet_twn.m3u8?t=1798055446&key=fbc8b3674a69acfed24a709c9aec886a
+https://127.0.0.1:8080/smartv/animalplanet_twn.m3u8?t=1798070551&key=b9cbf10f2471d9fe91e4cb9101438aed
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/博斯网球.png" group-title="Smartv",博斯网球
-https://127.0.0.1:8080/smartv/bositennis_twn.m3u8?t=1798055446&key=bf250e931224d87dfbe7a41bbc76de20
+https://127.0.0.1:8080/smartv/bositennis_twn.m3u8?t=1798070551&key=406ca1fdff1a17641ac8e419d0f92d0b
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/博斯运动2.png" group-title="Smartv",博斯运动2
-https://127.0.0.1:8080/smartv/bosisport2_twn.m3u8?t=1798055446&key=ae46d0fead0d43d27a3dd21be091d916
+https://127.0.0.1:8080/smartv/bosisport2_twn.m3u8?t=1798070551&key=d030e8544e1bf01ea790c7334f944434
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/博斯高球1.png" group-title="Smartv",博斯高球1
-https://127.0.0.1:8080/smartv/bosigolf1_twn.m3u8?t=1798055446&key=0b81d99fed37f8c73682bacdfba58204
+https://127.0.0.1:8080/smartv/bosigolf1_twn.m3u8?t=1798070551&key=16ccba8ed8681316984e31df91754365
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/博斯高球1.png" group-title="Smartv",博斯高球1
-https://127.0.0.1:8080/smartv/bosigolf1_twn.m3u8?t=1798055446&key=0b81d99fed37f8c73682bacdfba58204
+https://127.0.0.1:8080/smartv/bosigolf1_twn.m3u8?t=1798070551&key=16ccba8ed8681316984e31df91754365
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/好莱坞电影.png" group-title="Smartv",好莱坞电影
-https://127.0.0.1:8080/smartv/hollywoodmovies_twn.m3u8?t=1798055446&key=f0e236e2407080ff9c552acee1506672
+https://127.0.0.1:8080/smartv/hollywoodmovies_twn.m3u8?t=1798070551&key=cdc3b3f8574d1df2de0b486bb45ecd27
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/爱尔达体育1.png" group-title="Smartv",爱尔达体育1
-https://127.0.0.1:8080/smartv/eltasport2_twn.m3u8?t=1798055446&key=2dbc45f1a63c63cd6f03e1455a4ff74f
+https://127.0.0.1:8080/smartv/eltasport2_twn.m3u8?t=1798070551&key=528287e57616cdd84b21cb0b3bbcf7e1
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/爱尔达体育2.png" group-title="Smartv",爱尔达体育2
-https://127.0.0.1:8080/smartv/eltasport2_twn.m3u8?t=1798055446&key=2dbc45f1a63c63cd6f03e1455a4ff74f
+https://127.0.0.1:8080/smartv/eltasport2_twn.m3u8?t=1798070551&key=528287e57616cdd84b21cb0b3bbcf7e1
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/探索亚洲.png" group-title="Smartv",探索亚洲
-https://127.0.0.1:8080/smartv/discoverytwn_twn.m3u8?t=1798055446&key=47ce34f9616935a781748308576b3dd0
+https://127.0.0.1:8080/smartv/discoverytwn_twn.m3u8?t=1798070551&key=0dde6c090f7802438f3e79b9cd2107f8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/探索动力.png" group-title="Smartv",探索动力
-https://127.0.0.1:8080/smartv/discoveryturbo_twn.m3u8?t=1798055446&key=c60a650c7196fb28cb245820536778b2
+https://127.0.0.1:8080/smartv/discoveryturbo_twn.m3u8?t=1798070551&key=c3948a02a8aeb82bb8fcd6e910b344bd
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/星卫电影.png" group-title="Smartv",星卫电影
-https://127.0.0.1:8080/smartv/xingwei_movie.m3u8?t=1798055446&key=789c1f0a03b1bc15ba0756e76d862c68
+https://127.0.0.1:8080/smartv/xingwei_movie.m3u8?t=1798070551&key=6db6900e64579d76e4bc12b60e106172
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/时尚.png" group-title="Smartv",时尚
-https://127.0.0.1:8080/smartv/fashiontv_twn.m3u8?t=1798055446&key=9764792aa6e94d0b8ff73facb04299c4
+https://127.0.0.1:8080/smartv/fashiontv_twn.m3u8?t=1798070551&key=41aaf7000b77a290b9fe7acf4c65957a
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/东森财经.png" group-title="Smartv",东森财经
-https://127.0.0.1:8080/smartv/ettvcaijing_twn.m3u8?t=1798055446&key=9b46e0eea0bebf2b80120d2856b844a9
+https://127.0.0.1:8080/smartv/ettvcaijing_twn.m3u8?t=1798070551&key=220fbab589d432da327ba794bdeedaa6
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/东森超视.png" group-title="Smartv",东森超视
-https://127.0.0.1:8080/smartv/ettvsuper.m3u8?t=1798055446&key=2436f016068d6b133fb235c5bbf82914
+https://127.0.0.1:8080/smartv/ettvsuper.m3u8?t=1798070551&key=6953c3dc4ca71491522e2c9e0e1def33
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/民视新闻.png" group-title="Smartv",民视新闻
-https://127.0.0.1:8080/smartv/ftvnew_taiwan.m3u8?t=1798055446&key=46fbc27a5ef003d291d0d0c50582247c
+https://127.0.0.1:8080/smartv/ftvnew_taiwan.m3u8?t=1798070551&key=e48e39db19e38280b94278f5389158c6
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/美亚电影.png" group-title="Smartv",美亚电影
-https://127.0.0.1:8080/smartv/meiyamovie_twn.m3u8?t=1798055446&key=d847a78ef1069d5e6327a6a00d782b6e
+https://127.0.0.1:8080/smartv/meiyamovie_twn.m3u8?t=1798070551&key=e4c6661c9b3a0a9128f81036956be08e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/靖天卡通.png" group-title="Smartv",靖天卡通
-https://127.0.0.1:8080/smartv/jingtiancartoon_twn.m3u8?t=1798055446&key=626c6a01c3e4f93b4ba90a82ea5ccd50
+https://127.0.0.1:8080/smartv/jingtiancartoon_twn.m3u8?t=1798070551&key=44e0cb5cb7feb98a1d3ad692c820a66f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/非凡新闻.png" group-title="Smartv",非凡新闻
-https://127.0.0.1:8080/smartv/feifannews_twn.m3u8?t=1798055446&key=188b863145c1c8febe8903af9b302e6d
+https://127.0.0.1:8080/smartv/feifannews_twn.m3u8?t=1798070551&key=340316db485d9d73bf79ce8a31402a0c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/龙华戏剧.png" group-title="Smartv",龙华戏剧
-https://127.0.0.1:8080/smartv/lunghuaxiju_twn.m3u8?t=1798055446&key=f7876bbd7769c20a598d835eaa56bb51
+https://127.0.0.1:8080/smartv/lunghuaxiju_twn.m3u8?t=1798070551&key=6fe75f2073961be41b123c0fc9bbe8bb
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Awani.png" group-title="Smartv",Awani
-https://127.0.0.1:8080/smartv/Awani.m3u8?t=1798055446&key=7d9bfb14515610b38afc2e2331a8652a
+https://127.0.0.1:8080/smartv/Awani.m3u8?t=1798070551&key=e8103deccf38c3ce0b7476fad03cb5ff
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BBC.png" group-title="Smartv",BBC
-https://127.0.0.1:8080/smartv/bbc1_antik.m3u8?t=1798055446&key=735afd1c29da073a83e23b5d2d039a4e
+https://127.0.0.1:8080/smartv/bbc1_antik.m3u8?t=1798070551&key=93f2ad1b5e1eeeada81a346f9a1712c5
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BBC1.png" group-title="Smartv",BBC1
-https://127.0.0.1:8080/smartv/bbc1_antik.m3u8?t=1798055446&key=735afd1c29da073a83e23b5d2d039a4e
+https://127.0.0.1:8080/smartv/bbc1_antik.m3u8?t=1798070551&key=93f2ad1b5e1eeeada81a346f9a1712c5
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BBC2.png" group-title="Smartv",BBC2
-https://127.0.0.1:8080/smartv/bbc2_antik.m3u8?t=1798055446&key=1abd626b2fa6911dd290ce9f9fc3adac
+https://127.0.0.1:8080/smartv/bbc2_antik.m3u8?t=1798070551&key=00ecd56a6611c36ffa9d22af179cb2e7
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BBC WORLD NEWS.png" group-title="Smartv",BBC WORLD NEWS
-https://127.0.0.1:8080/smartv/bbcnews_twn.m3u8?t=1798055446&key=42e2e9d42c067d04f93a2d9278ba9d06
+https://127.0.0.1:8080/smartv/bbcnews_twn.m3u8?t=1798070551&key=27b2d44252de452e7a0badb31dd0045d
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/BTSports4.png" group-title="Smartv",BTSports4
-https://127.0.0.1:8080/smartv/btespn.m3u8?t=1798055446&key=300674b135249beaa30f4889b6d4768c
+https://127.0.0.1:8080/smartv/btespn.m3u8?t=1798070551&key=1e4b2d74854848bd3a72c24541b695b6
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/CNA亚洲新闻.png" group-title="Smartv",CNA亚洲新闻
-https://127.0.0.1:8080/smartv/cna.m3u8?t=1798055446&key=af8978db0f0dac49147d3243b0e2955c
+https://127.0.0.1:8080/smartv/cna.m3u8?t=1798070551&key=99da75750016ff1b4591bf8e2fb382fc
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/Euronews.png" group-title="Smartv",Euronews
-https://127.0.0.1:8080/smartv/euronews_antik.m3u8?t=1798055446&key=fa1fcb6babca0c8c6c63b1e693513b23
+https://127.0.0.1:8080/smartv/euronews_antik.m3u8?t=1798070551&key=5e651d517bf89975fc69c2409d06fe87
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/TLC旅游生活.png" group-title="Smartv",TLC旅游生活
-https://127.0.0.1:8080/smartv/tlc_twn.m3u8?t=1798055446&key=81bbefea9acf0bd0841ca751ea248dfc
+https://127.0.0.1:8080/smartv/tlc_twn.m3u8?t=1798070551&key=8645b54c0890358777dc5412da49a052
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/新加坡8.png" group-title="Smartv",新加坡8
-https://127.0.0.1:8080/smartv/TV8.m3u8?t=1798055446&key=c725f6329597f76c9551f839f6d6c811
+https://127.0.0.1:8080/smartv/TV8.m3u8?t=1798070551&key=b2444d0521d095dcecfc6780d730b418
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/翡翠.png" group-title="Smartv",翡翠
-https://127.0.0.1:8080/smartv/jade_twn.m3u8?t=1798055446&key=92416c75802ceb0b0c6bc453492235ef
+https://127.0.0.1:8080/smartv/jade_twn.m3u8?t=1798070551&key=a70575cff09e85e4d5ff227cf8943216
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/翡翠.png" group-title="Smartv",翡翠
-https://127.0.0.1:8080/smartv/Wlt.m3u8?t=1798055446&key=5d43651ce2534daa274d69e57f8a2634
+https://127.0.0.1:8080/smartv/Wlt.m3u8?t=1798070551&key=bd8e10cc46fe8ee2f51c5f6ad92d81d2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/公視新聞.png" group-title="YouTube「线路1」",公視新聞
 https://www.goodiptv.club/youtube/quwqlazU-c8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/鏡新聞.png" group-title="YouTube「线路1」",鏡新聞
@@ -5514,67 +5514,67 @@ http://[2409:8087:5e08:24::12]:6610/000000001000/2000000002000000014/index.m3u8?
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/第一财经.png" group-title="上海",第一财经
 http://[2409:8087:5e08:24::12]:6610/000000001000/2000000002000000004/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000002000000004&IASHttpSessionId=OTT19019320240419154124000281
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/东方卫视.png" group-title="上海",东方卫视
-https://127.0.0.1:8080/kankanews/dfws.m3u8?t=1798055446&key=f501ac17be44ed44c561112a37a4b2fb
+https://127.0.0.1:8080/kankanews/dfws.m3u8?t=1798070551&key=8c6dd04bd418912f7906ec0fc253377e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/上海新闻综合.png" group-title="上海",上海新闻综合
-https://127.0.0.1:8080/kankanews/shxwzh.m3u8?t=1798055446&key=9071095142cd5513feb9bcddce707700
+https://127.0.0.1:8080/kankanews/shxwzh.m3u8?t=1798070551&key=cb6bfa24e289b37ebd4a3fbbdf376de3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/上海外语.png" group-title="上海",上海外语
-https://127.0.0.1:8080/kankanews/shics.m3u8?t=1798055446&key=8963c1e8073373073358d0a7408184de
+https://127.0.0.1:8080/kankanews/shics.m3u8?t=1798070551&key=cfb5a71c2352e5931d568dc9ff50d355
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/上海都市.png" group-title="上海",上海都市
-https://127.0.0.1:8080/kankanews/shds.m3u8?t=1798055446&key=a290ce718fda946913e2254de092a0ff
+https://127.0.0.1:8080/kankanews/shds.m3u8?t=1798070551&key=5d1f2bbb1e810a4d429bb192664c240d
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/第一财经.png" group-title="上海",第一财经
-https://127.0.0.1:8080/kankanews/dycj.m3u8?t=1798055446&key=e9112571c383fe664b68eb6cea5fb362
+https://127.0.0.1:8080/kankanews/dycj.m3u8?t=1798070551&key=7fe7e72e89c995e3d1335032a1d7404e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/上海纪实人文.png" group-title="上海",上海纪实人文
-https://127.0.0.1:8080/kankanews/jsrw.m3u8?t=1798055446&key=9634b7ae7ffa98b8567c04a670ea046e
+https://127.0.0.1:8080/kankanews/jsrw.m3u8?t=1798070551&key=5a4543541b3a84b06d3434312db2ed12
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/哈哈炫动.png" group-title="上海",哈哈炫动
-https://127.0.0.1:8080/kankanews/hhxd.m3u8?t=1798055446&key=56c105e31986c9a1a1b54c6e0ed717b2
+https://127.0.0.1:8080/kankanews/hhxd.m3u8?t=1798070551&key=cc663f52cac23efedb131dfe3f933265
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/广东卫视.png" group-title="广东",广东卫视
 http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226248/index.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/广州综合.png" group-title="广东",广州综合
-https://127.0.0.1:8080/gztv/zhonghe.m3u8?t=1798055446&key=2f8768aedf0d7fce92e0f4a5da98d2e4
+https://127.0.0.1:8080/gztv/zhonghe.m3u8?t=1798070551&key=43df5837119f0e48e7b2ec58057d3f29
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/广州新闻.png" group-title="广东",广州新闻
-https://127.0.0.1:8080/gztv/xinwen.m3u8?t=1798055446&key=d042818001595dc81c1ca3ce0e1cce50
+https://127.0.0.1:8080/gztv/xinwen.m3u8?t=1798070551&key=0972669f7f67364fb889e083775360f3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/广州竞赛.png" group-title="广东",广州竞赛
-https://127.0.0.1:8080/gztv/jingsai.m3u8?t=1798055446&key=09af6bc9a1605547241a0718e60bf63d
+https://127.0.0.1:8080/gztv/jingsai.m3u8?t=1798070551&key=7918bb07a84d6dd82d92aae11768c687
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/广州影视.png" group-title="广东",广州影视
-https://127.0.0.1:8080/gztv/yingshi.m3u8?t=1798055446&key=9023c79865db982959718243291dcfa0
+https://127.0.0.1:8080/gztv/yingshi.m3u8?t=1798070551&key=b4568e6020f0b32b5cfbf3c6a7c72f50
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/广州法治.png" group-title="广东",广州法治
-https://127.0.0.1:8080/gztv/fazhi.m3u8?t=1798055446&key=edb3772d4bc10f6ef2439bafd727fad7
+https://127.0.0.1:8080/gztv/fazhi.m3u8?t=1798070551&key=3cbba813ba58e368f5a63980a44bc721
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/广州南国都市.png" group-title="广东",广州南国都市
-https://127.0.0.1:8080/gztv/shenghuo.m3u8?t=1798055446&key=54c8872c09bcf53ee446775273974928
+https://127.0.0.1:8080/gztv/shenghuo.m3u8?t=1798070551&key=44e8777fa20fbfcf2d26c70fa525af6f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/佛山综合.png" group-title="广东",佛山综合
-https://127.0.0.1:8080/fstv/fszh.m3u8?t=1798055446&key=fccebfd792819bc7bc83b45dfc534c89
+https://127.0.0.1:8080/fstv/fszh.m3u8?t=1798070551&key=92a61f6b0aebb3b11a82f8115114ce7a
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/佛山影视.png" group-title="广东",佛山影视
-https://127.0.0.1:8080/fstv/fsys.m3u8?t=1798055446&key=4efbeec8998cef8bf2276e2627e1fa72
+https://127.0.0.1:8080/fstv/fsys.m3u8?t=1798070551&key=5c03701df02846b581a5986309d8bab4
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/佛山公共.png" group-title="广东",佛山公共
-https://127.0.0.1:8080/fstv/fsgg.m3u8?t=1798055446&key=d5a7670bee2a89efdc944c6e6699d4c1
+https://127.0.0.1:8080/fstv/fsgg.m3u8?t=1798070551&key=7b2aa5e49d74949783a79df9d5fa4726
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/佛山南海.png" group-title="广东",佛山南海
-https://127.0.0.1:8080/fstv/fsnh.m3u8?t=1798055446&key=bdf3a7d5bb9112fc53be050e2dca0ea8
+https://127.0.0.1:8080/fstv/fsnh.m3u8?t=1798070551&key=de780bf86fa6e157363d1b895c0650d9
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/佛山顺德.png" group-title="广东",佛山顺德
-https://127.0.0.1:8080/fstv/fssd.m3u8?t=1798055446&key=cbcc81fa2d080a307452130ac5068653
+https://127.0.0.1:8080/fstv/fssd.m3u8?t=1798070551&key=1d066acfc3c8ec846f6119ac56e81a0f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/佛山高明.png" group-title="广东",佛山高明
-https://127.0.0.1:8080/fstv/fsgm.m3u8?t=1798055446&key=c8f85221f1d1ea25c365b3ec019fc96c
+https://127.0.0.1:8080/fstv/fsgm.m3u8?t=1798070551&key=c3b7fd988d2656b3bec12488eff47e54
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/佛山三水.png" group-title="广东",佛山三水
-https://127.0.0.1:8080/fstv/fsss.m3u8?t=1798055446&key=cacd07eb1ad4d469604ec9a100e3b543
+https://127.0.0.1:8080/fstv/fsss.m3u8?t=1798070551&key=4ba459ef6e9a1d0b8763a202852d8a6c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/深圳卫视.png" group-title="广东",深圳卫视
-https://127.0.0.1:8080/sztv/szws.m3u8?t=1798055446&key=60e4b7327902e87908a9043023da385e
+https://127.0.0.1:8080/sztv/szws.m3u8?t=1798070551&key=2e17d3c96eeb55dfd5d06c8f5be97c60
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/深圳娱乐.png" group-title="广东",深圳娱乐
-https://127.0.0.1:8080/sztv/szyl.m3u8?t=1798055446&key=f80150ede6d7249d02dd9e0498892c00
+https://127.0.0.1:8080/sztv/szyl.m3u8?t=1798070551&key=2b8f669ba60ece4bd53d2871874b4c5f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/深圳少儿.png" group-title="广东",深圳少儿
-https://127.0.0.1:8080/sztv/szse.m3u8?t=1798055446&key=7075b458495096eac73f2673ad951601
+https://127.0.0.1:8080/sztv/szse.m3u8?t=1798070551&key=6b7221ece4ce4da331eb71c191905b84
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/深圳公共.png" group-title="广东",深圳公共
-https://127.0.0.1:8080/sztv/szgg.m3u8?t=1798055446&key=3e26f0bcfe33be6b5802684561a54478
+https://127.0.0.1:8080/sztv/szgg.m3u8?t=1798070551&key=aeccceb5097c1213afdfabf912c6d5e3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/深圳财经生活.png" group-title="广东",深圳财经生活
-https://127.0.0.1:8080/sztv/szcjsh.m3u8?t=1798055446&key=0de88da0003a8921c41b0eafb24c90cf
+https://127.0.0.1:8080/sztv/szcjsh.m3u8?t=1798070551&key=265e733a3ae8895dc42ccefac7241406
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/深圳电视剧.png" group-title="广东",深圳电视剧
-https://127.0.0.1:8080/sztv/szdsj.m3u8?t=1798055446&key=498ff6c64b3ead845269b2cd50b52dea
+https://127.0.0.1:8080/sztv/szdsj.m3u8?t=1798070551&key=1c7459df2bd485d3ee994f15e91af346
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/宜和购物.png" group-title="广东",宜和购物
-https://127.0.0.1:8080/sztv/yhgw.m3u8?t=1798055446&key=d1437ca8f9a5a71a0da670bb9b02b54e
+https://127.0.0.1:8080/sztv/yhgw.m3u8?t=1798070551&key=2854d5d1bd9fb872c67e49b17d5ebf86
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/深圳都市.png" group-title="广东",深圳都市
-https://127.0.0.1:8080/sztv/szds.m3u8?t=1798055446&key=a2675529393fea3780712633de342edb
+https://127.0.0.1:8080/sztv/szds.m3u8?t=1798070551&key=7a41e340923829a7e0d3329410d19b4f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/深圳国际.png" group-title="广东",深圳国际
-https://127.0.0.1:8080/sztv/szgj.m3u8?t=1798055446&key=9f7ce85352e24e18088809cbe070e6d6
+https://127.0.0.1:8080/sztv/szgj.m3u8?t=1798070551&key=2009ea550efa6f31e8e50b57fcf03854
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/深圳移动.png" group-title="广东",深圳移动
-https://127.0.0.1:8080/sztv/szyd.m3u8?t=1798055446&key=c7bc21cdf4af242ad46e4a1e5e946572
+https://127.0.0.1:8080/sztv/szyd.m3u8?t=1798070551&key=328f25543e5e4f0b08640b965e46ef92
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/浙江卫视.png" group-title="浙江",浙江卫视
 http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/浙江钱江都市.png" group-title="浙江",浙江钱江都市
@@ -5734,25 +5734,25 @@ http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/龙游生活娱乐.png" group-title="浙江",龙游生活娱乐
 http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/江苏卫视.png" group-title="江苏",江苏卫视
-https://127.0.0.1:8080/jstv/jsws.m3u8?t=1798055446&key=fd0b8170cb4627c5d869b1d1e7812885
+https://127.0.0.1:8080/jstv/jsws.m3u8?t=1798070551&key=ae52c94dda2f7a01564566cbc7e88b5e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/江苏城市.png" group-title="江苏",江苏城市
-https://127.0.0.1:8080/jstv/jscs.m3u8?t=1798055446&key=7ce97de0400ef935b99637ef93caaa7b
+https://127.0.0.1:8080/jstv/jscs.m3u8?t=1798070551&key=2ce179223450193bffd0c936f50023ce
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/江苏新闻.png" group-title="江苏",江苏新闻
-https://127.0.0.1:8080/jstv/jsgg.m3u8?t=1798055446&key=2d130c46464f4fc9dc65a24639f30ae3
+https://127.0.0.1:8080/jstv/jsgg.m3u8?t=1798070551&key=5b533baf6ec3648e2fc64cd5b9ce6cb1
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/江苏综艺.png" group-title="江苏",江苏综艺
-https://127.0.0.1:8080/jstv/jszy.m3u8?t=1798055446&key=1aaaad0a039d4118741b310ec37319cf
+https://127.0.0.1:8080/jstv/jszy.m3u8?t=1798070551&key=84e6bd8c8d3405ddec8ee18962284dd2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/江苏影视.png" group-title="江苏",江苏影视
-https://127.0.0.1:8080/jstv/jsys.m3u8?t=1798055446&key=80dee98a090cf6c56acf431643842fe5
+https://127.0.0.1:8080/jstv/jsys.m3u8?t=1798070551&key=4ad64eab258b98767bc7d0f5c134d85b
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/江苏体育.png" group-title="江苏",江苏体育
-https://127.0.0.1:8080/jstv/jsty.m3u8?t=1798055446&key=0ae833f04b0d7c81c4eb5902c8a890c1
+https://127.0.0.1:8080/jstv/jsty.m3u8?t=1798070551&key=0e1a307d872deefb3ddd7afa7374df1c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/江苏教育.png" group-title="江苏",江苏教育
-https://127.0.0.1:8080/jstv/jsjy.m3u8?t=1798055446&key=ce194b426e787a9cf0cbb05cea60bc7f
+https://127.0.0.1:8080/jstv/jsjy.m3u8?t=1798070551&key=884abf7fc1f2cf988a19c78308b8c44b
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/江苏国际.png" group-title="江苏",江苏国际
-https://127.0.0.1:8080/jstv/jsgj.m3u8?t=1798055446&key=5189b5ed9b5592b2417d8b17523491ff
+https://127.0.0.1:8080/jstv/jsgj.m3u8?t=1798070551&key=794a36b570333d3e3ac9e10795502692
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/好享购物.png" group-title="江苏",好享购物
-https://127.0.0.1:8080/jstv/hxgw.m3u8?t=1798055446&key=79350b38d8d10ac7ef7a907e0b8defdb
+https://127.0.0.1:8080/jstv/hxgw.m3u8?t=1798070551&key=dd4204a71c11d16dde7ba000d546b864
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/优漫卡通.png" group-title="江苏",优漫卡通
-https://127.0.0.1:8080/jstv/ymkt.m3u8?t=1798055446&key=aa56738174fd9a737a6723394452392a
+https://127.0.0.1:8080/jstv/ymkt.m3u8?t=1798070551&key=25bb800406252ebdc1b5d071bf2b3651
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/南京新闻.png" group-title="江苏",南京新闻
 http://live.nbs.cn/channels/njtv/xwzh/nbs06.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/南京教科.png" group-title="江苏",南京教科
@@ -5858,21 +5858,21 @@ http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/湘潭公共频道.png" group-title="湖南",湘潭公共频道
 http://live.hnxttv.com:9601/live/dspd/800K/tzwj_video.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽卫视.png" group-title="安徽",安徽卫视
-https://127.0.0.1:8080/ahtv/ahws.m3u8?t=1798055446&key=e0eac99864ff236ec9e4506b5b4332a7
+https://127.0.0.1:8080/ahtv/ahws.m3u8?t=1798070551&key=d85a7e94cdcf1cb970e452524022e788
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽经济生活.png" group-title="安徽",安徽经济生活
-https://127.0.0.1:8080/ahtv/ahjjsh.m3u8?t=1798055446&key=cad5a83aa59aa7f8e100a77a739f0ab2
+https://127.0.0.1:8080/ahtv/ahjjsh.m3u8?t=1798070551&key=9f58d7e586ca6bbf6e0a25fc8d91e3ed
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽综艺体育.png" group-title="安徽",安徽综艺体育
-https://127.0.0.1:8080/ahtv/ahzyty.m3u8?t=1798055446&key=392746974d6f8e674c0803b26e22414d
+https://127.0.0.1:8080/ahtv/ahzyty.m3u8?t=1798070551&key=bdc8a33edc675894cfc300ca920b491f
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽影视.png" group-title="安徽",安徽影视
-https://127.0.0.1:8080/ahtv/ahys.m3u8?t=1798055446&key=2c05db2f8005b6d6c1165343e57750a6
+https://127.0.0.1:8080/ahtv/ahys.m3u8?t=1798070551&key=8e09a18a06f1984f7744f4c7a175b1dd
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽公共.png" group-title="安徽",安徽公共
-https://127.0.0.1:8080/ahtv/ahgg.m3u8?t=1798055446&key=e9faf67db592d8a0b19a0f8a825f6426
+https://127.0.0.1:8080/ahtv/ahgg.m3u8?t=1798070551&key=38fa4e87fe02c638f8269f423896cb5e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽农业科教.png" group-title="安徽",安徽农业科教
-https://127.0.0.1:8080/ahtv/ahnykj.m3u8?t=1798055446&key=a746fdf27222b6b45fdac0eb107f6a55
+https://127.0.0.1:8080/ahtv/ahnykj.m3u8?t=1798070551&key=1aa38f984fc5758bf49eaa527a0c7f52
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽国际.png" group-title="安徽",安徽国际
-https://127.0.0.1:8080/ahtv/ahgj.m3u8?t=1798055446&key=255436ef0789dbb139751dd3394801db
+https://127.0.0.1:8080/ahtv/ahgj.m3u8?t=1798070551&key=b7a1178428b105e866abb3296310d5af
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/安徽移动.png" group-title="安徽",安徽移动
-https://127.0.0.1:8080/ahtv/ahyd.m3u8?t=1798055446&key=dd5a2431d1d5bcd0d1191711dcb754d2
+https://127.0.0.1:8080/ahtv/ahyd.m3u8?t=1798070551&key=5e0c4a4f5cff5ef8258f957e8d571797
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/武汉新闻综合.png" group-title="湖北",武汉新闻综合
 http://stream.appwuhan.com/1tzb/sd/live.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/武汉电视剧.png" group-title="湖北",武汉电视剧
@@ -5898,21 +5898,21 @@ http://hbqjdb.chinashadt.com:2035/live/3.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/潜江乡村.png" group-title="湖北",潜江乡村
 http://hbqjdb.chinashadt.com:2035/live/4.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/江西都市.png" group-title="江西",江西都市
-https://127.0.0.1:8080/gitv/jxds.m3u8?t=1798055446&key=8bf22d83f39172a456d50a623bf7032f
+https://127.0.0.1:8080/gitv/jxds.m3u8?t=1798070551&key=121e5be876eeade35d7e99aa8482d4a8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/江西经济生活.png" group-title="江西",江西经济生活
-https://127.0.0.1:8080/gitv/jxjs.m3u8?t=1798055446&key=ece44e32fe5ee6e029c8ff08d9437e60
+https://127.0.0.1:8080/gitv/jxjs.m3u8?t=1798070551&key=7ac0e8a2b74d0e1d3499e020b77a31af
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/江西影视旅游.png" group-title="江西",江西影视旅游
-https://127.0.0.1:8080/gitv/jxys.m3u8?t=1798055446&key=c61f9e26544d888b3c196df41e66155f
+https://127.0.0.1:8080/gitv/jxys.m3u8?t=1798070551&key=2752ccb1313eddcdb448ae4da07583ca
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/江西公共农业.png" group-title="江西",江西公共农业
-https://127.0.0.1:8080/gitv/jxgg.m3u8?t=1798055446&key=320e0ef56a1c455201fc6910ede2d479
+https://127.0.0.1:8080/gitv/jxgg.m3u8?t=1798070551&key=5ed1c2db61534d1fd53ac3aeb776dccb
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/江西少儿.png" group-title="江西",江西少儿
-https://127.0.0.1:8080/gitv/jxse.m3u8?t=1798055446&key=32bf086883d2e30d8512689028989d04
+https://127.0.0.1:8080/gitv/jxse.m3u8?t=1798070551&key=65239bdda8bb64bb5357a3304bac506c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/江西新闻.png" group-title="江西",江西新闻
-https://127.0.0.1:8080/gitv/jxxw.m3u8?t=1798055446&key=e60f58098138240b8b9b53891937688b
+https://127.0.0.1:8080/gitv/jxxw.m3u8?t=1798070551&key=ba42e645b60f764921b9edd69438bc14
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/风尚购物.png" group-title="江西",风尚购物
-https://127.0.0.1:8080/gitv/fsgw.m3u8?t=1798055446&key=d810d968c1d8e7d4b3cfb2c6921ddfd5
+https://127.0.0.1:8080/gitv/fsgw.m3u8?t=1798070551&key=33f956c25ab53b87106bce8f275e7444
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/江西教育.png" group-title="江西",江西教育
-https://127.0.0.1:8080/gitv/jxjy.m3u8?t=1798055446&key=9046c2120452befd3effe8ca9a79f8eb
+https://127.0.0.1:8080/gitv/jxjy.m3u8?t=1798070551&key=f8b924c13ffbd6e373e60b14e82bd85e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/赣州新闻.png" group-title="江西",赣州新闻
 http://wb.jxgztv.com/live/gztv1.flv
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/赣州公共.png" group-title="江西",赣州公共
@@ -5984,39 +5984,39 @@ http://live02.jxtvcn.com.cn/live-jxtvcn/ganyun_fenyi_tv.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/井冈山1套.png" group-title="江西",井冈山1套
 http://live02.jxtvcn.com.cn/live-jxtvcn/ganyun_jgs.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河南卫视.png" group-title="河南",河南卫视
-https://127.0.0.1:8080/hntv/hnws.m3u8?t=1798055446&key=3f7be3944e20d6d75da4c4ea9372329b
+https://127.0.0.1:8080/hntv/hnws.m3u8?t=1798070551&key=601bd0bb1c887b464cc4eb5597fa2923
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河南都市.png" group-title="河南",河南都市
-https://127.0.0.1:8080/hntv/hnds.m3u8?t=1798055446&key=88875a0159a1192c1a45e500922edce9
+https://127.0.0.1:8080/hntv/hnds.m3u8?t=1798070551&key=cddaa1a59fd2dac7b010570b6a33dd87
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河南民生.png" group-title="河南",河南民生
-https://127.0.0.1:8080/hntv/hnms.m3u8?t=1798055446&key=121731077ea29db28090bd2bd09d0cb7
+https://127.0.0.1:8080/hntv/hnms.m3u8?t=1798070551&key=db1a98352bf42d87f98a43102eb9bfc3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河南法治.png" group-title="河南",河南法治
-https://127.0.0.1:8080/hntv/hmfz.m3u8?t=1798055446&key=c8f71889acbfb341acf0221f2291e15a
+https://127.0.0.1:8080/hntv/hmfz.m3u8?t=1798070551&key=6647b84f790bda22a3b2ec2d3b6d101d
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河南电视剧.png" group-title="河南",河南电视剧
-https://127.0.0.1:8080/hntv/hndsj.m3u8?t=1798055446&key=9acdc6dae6002550e3be1ccd4e33992b
+https://127.0.0.1:8080/hntv/hndsj.m3u8?t=1798070551&key=4a68b0cf6789a75776bd44f30adaf38a
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河南新闻.png" group-title="河南",河南新闻
-https://127.0.0.1:8080/hntv/hnxw.m3u8?t=1798055446&key=b83df141282bc68a76a4d2837e1baefe
+https://127.0.0.1:8080/hntv/hnxw.m3u8?t=1798070551&key=4340dda92ec7a1546ad948ee3bbfabd7
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/欢腾购物.png" group-title="河南",欢腾购物
-https://127.0.0.1:8080/hntv/htgw.m3u8?t=1798055446&key=ea5f7e94a847fcccec818f531e383fe7
+https://127.0.0.1:8080/hntv/htgw.m3u8?t=1798070551&key=cd702048da2dadc809155747049d694d
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河南公共.png" group-title="河南",河南公共
-https://127.0.0.1:8080/hntv/hngg.m3u8?t=1798055446&key=f31e0e9476773372f7faf2866624a75a
+https://127.0.0.1:8080/hntv/hngg.m3u8?t=1798070551&key=f0fd900be8c6ebf9cec6b97faaedcda6
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河南乡村.png" group-title="河南",河南乡村
-https://127.0.0.1:8080/hntv/hnxc.m3u8?t=1798055446&key=c58321e172c98045b21d9765db3b3f85
+https://127.0.0.1:8080/hntv/hnxc.m3u8?t=1798070551&key=68ce8c0052f64818c5c17b3b7b5235a2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河南国际.png" group-title="河南",河南国际
-https://127.0.0.1:8080/hntv/hngj.m3u8?t=1798055446&key=829bfb75f920cd595ab21e7958555154
+https://127.0.0.1:8080/hntv/hngj.m3u8?t=1798070551&key=8b303c47969585bf4ac0b4963172f980
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河南梨园.png" group-title="河南",河南梨园
-https://127.0.0.1:8080/hntv/hnly.m3u8?t=1798055446&key=ccc00b9b5eb4cce639bb6dce5822cff1
+https://127.0.0.1:8080/hntv/hnly.m3u8?t=1798070551&key=6fb5c650f11ce21f5cf7f965155d87f5
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/文物宝库.png" group-title="河南",文物宝库
-https://127.0.0.1:8080/hntv/wwbk.m3u8?t=1798055446&key=f1da53e5c151a5674ed4d64dcc532e55
+https://127.0.0.1:8080/hntv/wwbk.m3u8?t=1798070551&key=1f33b054a360d4d0a06356f7e4b0e988
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/武术世界.png" group-title="河南",武术世界
-https://127.0.0.1:8080/hntv/wspd.m3u8?t=1798055446&key=9cb2e206511ffeaa98df980632c3c6d7
+https://127.0.0.1:8080/hntv/wspd.m3u8?t=1798070551&key=ab4351b3c95a766ed0ac3a7255fff761
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/睛彩中原.png" group-title="河南",睛彩中原
-https://127.0.0.1:8080/hntv/jczy.m3u8?t=1798055446&key=5a40ac4a38119ee875206e479f1c778d
+https://127.0.0.1:8080/hntv/jczy.m3u8?t=1798070551&key=a5738c218ed28518c9f1d68bfbcef91c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/移动戏曲.png" group-title="河南",移动戏曲
-https://127.0.0.1:8080/hntv/ydxj.m3u8?t=1798055446&key=b4411961cfcb25909fdaa9e7df33af06
+https://127.0.0.1:8080/hntv/ydxj.m3u8?t=1798070551&key=84d8d8134268ae6c3a38eddf8fbb973c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/象视界.png" group-title="河南",象视界
-https://127.0.0.1:8080/hntv/xsj.m3u8?t=1798055446&key=7d41c741d7edf074952fc34d7709281e
+https://127.0.0.1:8080/hntv/xsj.m3u8?t=1798070551&key=c6aaf026ee8f587274b98c71af1bedc3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/国学频道.png" group-title="河南",国学频道
-https://127.0.0.1:8080/hntv/gxpd.m3u8?t=1798055446&key=0e77ad4fc9fffed5c565cca0258876d0
+https://127.0.0.1:8080/hntv/gxpd.m3u8?t=1798070551&key=b86b3258e059d104f87cac3d5163ce32
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河北卫视.png" group-title="河北",河北卫视
 https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1963555056&k=a2a2ee6412906c8b2d9a6fd19116c6d9
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河北经济.png" group-title="河北",河北经济
@@ -6032,61 +6032,61 @@ https://tv.pull.hebtv.com/jishi/shaoerkejiao.m3u8?t=1963555882&k=3b5e2390e33ef21
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河北公共.png" group-title="河北",河北公共
 https://tv.pull.hebtv.com/jishi/gonggongpindao.m3u8?t=1963555917&k=fc9fcfabd123ab877e24ee9a0ef0c862
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河北卫视.png" group-title="河北",河北卫视
-https://127.0.0.1:8080/hebtv/hbws.m3u8?t=1798055446&key=961d806a641bf95ec7b6811d4ef43688
+https://127.0.0.1:8080/hebtv/hbws.m3u8?t=1798070551&key=0724404952eec9bedeaf844db0ccab2b
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河北经济.png" group-title="河北",河北经济
-https://127.0.0.1:8080/hebtv/hbjj.m3u8?t=1798055446&key=818c2483f479cb370770f8965b80afea
+https://127.0.0.1:8080/hebtv/hbjj.m3u8?t=1798070551&key=31716b1c5b0a2aca06eba3b546368178
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河北农民.png" group-title="河北",河北农民
-https://127.0.0.1:8080/hebtv/hbnm.m3u8?t=1798055446&key=464369d50897510a2a4bf715dd448f84
+https://127.0.0.1:8080/hebtv/hbnm.m3u8?t=1798070551&key=635ef95d3214427a573ce88a3da8ed20
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河北都市.png" group-title="河北",河北都市
-https://127.0.0.1:8080/hebtv/hbds.m3u8?t=1798055446&key=100838b935e80a25084e2a1082e21dfd
+https://127.0.0.1:8080/hebtv/hbds.m3u8?t=1798070551&key=287bfc66daea41dab617e82f59913dc3
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河北影视.png" group-title="河北",河北影视
-https://127.0.0.1:8080/hebtv/hbys.m3u8?t=1798055446&key=cfd381369c34487140ff129892355177
+https://127.0.0.1:8080/hebtv/hbys.m3u8?t=1798070551&key=ea70c7758be88afb84a54260ac318088
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/少儿科教.png" group-title="河北",少儿科教
-https://127.0.0.1:8080/hebtv/hbsekj.m3u8?t=1798055446&key=2e310b1a65fc545418c3b1c295532702
+https://127.0.0.1:8080/hebtv/hbsekj.m3u8?t=1798070551&key=09c07e51b7a6c9b0cb5dd12212181758
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/河北公共.png" group-title="河北",河北公共
-https://127.0.0.1:8080/hebtv/hbgg.m3u8?t=1798055446&key=f8edb1e1269aaa07d5e04e25b56a6be8
+https://127.0.0.1:8080/hebtv/hbgg.m3u8?t=1798070551&key=56c1f5d9846bcf3336a8f1e9ce2b5231
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/三佳购物.png" group-title="河北",三佳购物
-https://127.0.0.1:8080/hebtv/hbsjgw.m3u8?t=1798055446&key=76a6f6f4a4373471ed99aa0590fe43b6
+https://127.0.0.1:8080/hebtv/hbsjgw.m3u8?t=1798070551&key=0367b51ba8d326a2af2aabfda84f7586
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南卫视.png" group-title="云南",云南卫视
-https://127.0.0.1:8080/yntv/ynws.m3u8?t=1798055446&key=7b6ec21a373bc70560c420b6e95d35f1
+https://127.0.0.1:8080/yntv/ynws.m3u8?t=1798070551&key=2c8407304849993185305f6f033feadd
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南都市.png" group-title="云南",云南都市
-https://127.0.0.1:8080/yntv/ynds.m3u8?t=1798055446&key=ba4676d8cebdb2b12479b4652cada519
+https://127.0.0.1:8080/yntv/ynds.m3u8?t=1798070551&key=34d57a0e3e96ebd676c022cbb01eb028
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南娱乐.png" group-title="云南",云南娱乐
-https://127.0.0.1:8080/yntv/ynyl.m3u8?t=1798055446&key=7364c4ffc1be0d1f52d5a98a1cdc3828
+https://127.0.0.1:8080/yntv/ynyl.m3u8?t=1798070551&key=2fe12d6bb60fe2a067f969fcde01a955
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/康旅频道.png" group-title="云南",康旅频道
-https://127.0.0.1:8080/yntv/ynkl.m3u8?t=1798055446&key=1210dc49a4b234aaac538501dab130b8
+https://127.0.0.1:8080/yntv/ynkl.m3u8?t=1798070551&key=70b8a11daa81d1665ea929db41d8d500
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/澜湄国际.png" group-title="云南",澜湄国际
-https://127.0.0.1:8080/yntv/yngj.m3u8?t=1798055446&key=7a1bc63bb2e3367207033bded3e8af7a
+https://127.0.0.1:8080/yntv/yngj.m3u8?t=1798070551&key=d3688cfa6f3f94fb182f01598db97906
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/云南少儿.png" group-title="云南",云南少儿
-https://127.0.0.1:8080/yntv/ynse.m3u8?t=1798055446&key=1dd186f9b50862c7bcab0d028a312c80
+https://127.0.0.1:8080/yntv/ynse.m3u8?t=1798070551&key=889bcddaee184911b9be58df91900c72
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州卫视.png" group-title="贵州",贵州卫视
-https://127.0.0.1:8080/gzstv/gzws.m3u8?t=1798055446&key=b12830544b0ea3860f2186df2125ec39
+https://127.0.0.1:8080/gzstv/gzws.m3u8?t=1798070551&key=9e5cf661ae13d9f9861e1967da63eea8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州公共.png" group-title="贵州",贵州公共
-https://127.0.0.1:8080/gzstv/gzgg.m3u8?t=1798055446&key=bd4ea1a137d04cc3973f4a3a1ff11241
+https://127.0.0.1:8080/gzstv/gzgg.m3u8?t=1798070551&key=ce0e262b7507a3d4b561549a686c6be2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州影视.png" group-title="贵州",贵州影视
-https://127.0.0.1:8080/gzstv/gzwy.m3u8?t=1798055446&key=5d29bac85f3187ce02a2b6018f6e2b86
+https://127.0.0.1:8080/gzstv/gzwy.m3u8?t=1798070551&key=5fba6d6af1d9e677eb9f0705093a8703
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州生活.png" group-title="贵州",贵州生活
-https://127.0.0.1:8080/gzstv/gzsh.m3u8?t=1798055446&key=0e6406f5fb75505ee0bef6d703aa49b5
+https://127.0.0.1:8080/gzstv/gzsh.m3u8?t=1798070551&key=ed2cdf2a703e11f8796349b047edb4a0
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州法制.png" group-title="贵州",贵州法制
-https://127.0.0.1:8080/gzstv/gzfz.m3u8?t=1798055446&key=e9c8cc789485ce2de623a7855bc57faf
+https://127.0.0.1:8080/gzstv/gzfz.m3u8?t=1798070551&key=dd55668f4e4af3cad94e82f2b3dce222
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州科教.png" group-title="贵州",贵州科教
-https://127.0.0.1:8080/gzstv/gzkj.m3u8?t=1798055446&key=ad32476afe9fbdf75ad4341d314fc7fc
+https://127.0.0.1:8080/gzstv/gzkj.m3u8?t=1798070551&key=427c17c30ccaa9fa3e14dcdfa7e68a1e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州经济.png" group-title="贵州",贵州经济
-https://127.0.0.1:8080/gzstv/gzjj.m3u8?t=1798055446&key=70e31f872161b9bb3e69374665c5c734
+https://127.0.0.1:8080/gzstv/gzjj.m3u8?t=1798070551&key=fe72c4e824fc4749ab15b6a5e8d8f844
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州家有购物.png" group-title="贵州",贵州家有购物
-https://127.0.0.1:8080/gzstv/gzjygw.m3u8?t=1798055446&key=939c1ef3fb910d564b2f5c46e55662a7
+https://127.0.0.1:8080/gzstv/gzjygw.m3u8?t=1798070551&key=964ea9691cd1f4f17f7fa7bbf84f8e7c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州移动.png" group-title="贵州",贵州移动
-https://127.0.0.1:8080/gzstv/gzyd.m3u8?t=1798055446&key=ae4bf4bb46c99fa3f69b5a69e6742605
+https://127.0.0.1:8080/gzstv/gzyd.m3u8?t=1798070551&key=9daea0f0fd531e912c409e91b7b483bb
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州综合广播.png" group-title="贵州",贵州综合广播
-https://127.0.0.1:8080/gzstv/fm946.m3u8?t=1798055446&key=3bce08670c87d5e64c480f244316b886
+https://127.0.0.1:8080/gzstv/fm946.m3u8?t=1798070551&key=1e8fa43c7838f9a54bca9be452a5cc81
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州经济广播.png" group-title="贵州",贵州经济广播
-https://127.0.0.1:8080/gzstv/fm989.m3u8?t=1798055446&key=d76c81ff34f0bb5258287cbea422c99c
+https://127.0.0.1:8080/gzstv/fm989.m3u8?t=1798070551&key=c25a7cc67f544af5d72528b95409daf2
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州音乐广播.png" group-title="贵州",贵州音乐广播
-https://127.0.0.1:8080/gzstv/fm916.m3u8?t=1798055446&key=e3f36ad8c5b2b3ed46a32b476e8c2216
+https://127.0.0.1:8080/gzstv/fm916.m3u8?t=1798070551&key=64f6e75d9e46861af645064fd9dd68fc
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州交通广播.png" group-title="贵州",贵州交通广播
-https://127.0.0.1:8080/gzstv/fm952.m3u8?t=1798055446&key=61c717aec984a7f960133665fb16b464
+https://127.0.0.1:8080/gzstv/fm952.m3u8?t=1798070551&key=11e7148c55130b6464a43986ae0d70a5
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/贵州旅游广播.png" group-title="贵州",贵州旅游广播
-https://127.0.0.1:8080/gzstv/fm972.m3u8?t=1798055446&key=c66b8145739495f825c1d4ce6fedcd94
+https://127.0.0.1:8080/gzstv/fm972.m3u8?t=1798070551&key=1c7bc1a59ca62506d236980ea808480c
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/山西卫视.png" group-title="山西",山西卫视
 http://liveflash.sxrtv.com/live/sxwshd.m3u8?sub_m3u8=true&edge_slice=true
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/山西经济.png" group-title="山西",山西经济
@@ -6100,17 +6100,17 @@ http://liveflash.sxrtv.com/live/sxfilm.m3u8?sub_m3u8=true&edge_slice=true
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/山西黄河.png" group-title="山西",山西黄河
 http://liveflash.sxrtv.com/live/huanghe.m3u8?sub_m3u8=true&edge_slice=true
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/山西卫视.png" group-title="山西",山西卫视
-https://127.0.0.1:8080/sxrtv/sxws.m3u8?t=1798055446&key=0ebdd8e1a91e15c3226c5f6174e86528
+https://127.0.0.1:8080/sxrtv/sxws.m3u8?t=1798070551&key=5ed3639dea67fe48ac196acf8b9e132b
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/山西经济.png" group-title="山西",山西经济
-https://127.0.0.1:8080/sxrtv/sxjj.m3u8?t=1798055446&key=234201368f7cfa9035110c19f5b27363
+https://127.0.0.1:8080/sxrtv/sxjj.m3u8?t=1798070551&key=a3d5bfb70ccec3b0717e7d03f1287775
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/山西社会与法治.png" group-title="山西",山西社会与法治
-https://127.0.0.1:8080/sxrtv/sxshfz.m3u8?t=1798055446&key=e65bddd0b3b939dcd40caf4998f6f5ee
+https://127.0.0.1:8080/sxrtv/sxshfz.m3u8?t=1798070551&key=ea20320bd90f86a25c09380dcafd52cc
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/山西文体生活.png" group-title="山西",山西文体生活
-https://127.0.0.1:8080/sxrtv/sxwtsh.m3u8?t=1798055446&key=237c2a043501c828c451dd87b31952c3
+https://127.0.0.1:8080/sxrtv/sxwtsh.m3u8?t=1798070551&key=f62ea0a0190e9797685f983c4de2c722
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/山西影视.png" group-title="山西",山西影视
-https://127.0.0.1:8080/sxrtv/sxys.m3u8?t=1798055446&key=a7fe6e4c6f606e448fbd3421ff061bb1
+https://127.0.0.1:8080/sxrtv/sxys.m3u8?t=1798070551&key=631dca0ee0d6cff120fe7246efdb22e4
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/山西黄河.png" group-title="山西",山西黄河
-https://127.0.0.1:8080/sxrtv/sxhh.m3u8?t=1798055446&key=96f7f712e00520a266266b0e2ac996e0
+https://127.0.0.1:8080/sxrtv/sxhh.m3u8?t=1798070551&key=aeeb92b49fd466d850722b2315dd1bb5
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/海南卫视.png" group-title="海南",海南卫视
 https://live3.hnntv.cn/srs/tv/lywsgq.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/三沙卫视.png" group-title="海南",三沙卫视
@@ -6174,21 +6174,21 @@ http://live.kanwz.net/zhpd/sd/live.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/吴忠公共.png" group-title="宁夏",吴忠公共
 http://live.kanwz.net/ggpd/sd/live.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/吉林卫视.png" group-title="吉林",吉林卫视
-https://127.0.0.1:8080/jlntv/jlws.m3u8?t=1798055446&key=f38288e10691711e4b234c94a1d756d7
+https://127.0.0.1:8080/jlntv/jlws.m3u8?t=1798070551&key=e08dffccbc7a471dd6315a72013ad498
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/吉林都市.png" group-title="吉林",吉林都市
-https://127.0.0.1:8080/jlntv/jlds.m3u8?t=1798055446&key=5ef991e14a015d6ddc73cac968265664
+https://127.0.0.1:8080/jlntv/jlds.m3u8?t=1798070551&key=b19ef8a34ee8da96ce832480c19ffa68
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/吉林生活.png" group-title="吉林",吉林生活
-https://127.0.0.1:8080/jlntv/jlsh.m3u8?t=1798055446&key=7507aa2fe178ff917a5cde9a00a373af
+https://127.0.0.1:8080/jlntv/jlsh.m3u8?t=1798070551&key=a80898ef509048084abca291a1ce908e
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/吉林影视.png" group-title="吉林",吉林影视
-https://127.0.0.1:8080/jlntv/jlys.m3u8?t=1798055446&key=e0dc41bed92da2e08d175bdfd2017e69
+https://127.0.0.1:8080/jlntv/jlys.m3u8?t=1798070551&key=e67df697038d36283d9b8c9baf06f599
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/吉林乡村.png" group-title="吉林",吉林乡村
-https://127.0.0.1:8080/jlntv/jlxc.m3u8?t=1798055446&key=4d6ff5713b1f5dee86420d149ea3f6ec
+https://127.0.0.1:8080/jlntv/jlxc.m3u8?t=1798070551&key=39025f2efc8979b843f9b0596aa8983a
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/吉林公共新闻.png" group-title="吉林",吉林公共新闻
-https://127.0.0.1:8080/jlntv/jlggxw.m3u8?t=1798055446&key=35c7c0834424a9a604db467e41ec702e
+https://127.0.0.1:8080/jlntv/jlggxw.m3u8?t=1798070551&key=04bddfdcb3cec8b819db4da8c70962b0
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/吉林综艺文化.png" group-title="吉林",吉林综艺文化
-https://127.0.0.1:8080/jlntv/jlzywh.m3u8?t=1798055446&key=fe5e01563cf1f470cd3ae0a11b070274
+https://127.0.0.1:8080/jlntv/jlzywh.m3u8?t=1798070551&key=bf9f7d1f94e67c1b878150ff1e725a26
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/东北戏曲.png" group-title="吉林",东北戏曲
-https://127.0.0.1:8080/jlntv/dbxq.m3u8?t=1798055446&key=bd046ce84231ba5d152113790f55e5a2
+https://127.0.0.1:8080/jlntv/dbxq.m3u8?t=1798070551&key=c6abd7fb82b0162bffa9f7a751daa2d5
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/德惠综合.png" group-title="吉林",德惠综合
 http://stream11.jlntv.cn/dehuitv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/九台区电视台.png" group-title="吉林",九台区电视台
@@ -12667,4 +12667,4 @@ https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/f93cb9edd30544b787
 https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/7fc7a246576744e1b032622846c1fd43/1200.m3u8
 #EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/熊熊乐园52.png" group-title="熊熊乐园",熊熊乐园52
 https://newcntv.qcloudcdn.com/asp/hls/1200/0303000a/3/default/23d304c091184090b3b6ceef8822a273/1200.m3u8
-#EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/2026-12-23 19:50:46.png" group-title="更新时间",2026-12-23 19:50:46
+#EXTINF:-1 tvg-logo="https://mirror.ghproxy.com/https://raw.githubusercontent.com/linitfor/epg/main/logo/2026-12-24 00:02:31.png" group-title="更新时间",2026-12-24 00:02:31
